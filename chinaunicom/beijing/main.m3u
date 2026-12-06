@@ -40,6 +40,8 @@ http://192.168.2.1:4022/rtp/239.3.1.130:8004
 http://192.168.2.1:4022/rtp/239.3.1.245:2000
 ######央视频道end######
 ######卫视频道######
+#EXTINF:-1 tvg-id="beijingweishi" tvg-name="北京卫视4K" tvg-logo="https://logo.laobaitv.net/北京卫视4K" group-title="卫视频道",北京卫视4K
+http://192.168.2.1:4022/rtp/239.3.1.118:8001
 #EXTINF:-1 tvg-id="hunanweishi" tvg-name="湖南卫视4K" tvg-logo="https://logo.laobaitv.net/湖南卫视4K" group-title="卫视频道",湖南卫视4K
 http://192.168.2.1:4022/rtp/239.3.1.112:3002
 #EXTINF:-1 tvg-id="zhejiangweishi" tvg-name="浙江卫视4K" tvg-logo="https://logo.laobaitv.net/浙江卫视4K" group-title="卫视频道",浙江卫视4K
@@ -50,20 +52,40 @@ http://192.168.2.1:4022/rtp/239.3.1.113:3003
 http://192.168.2.1:4022/rtp/239.3.1.119:3006
 #EXTINF:-1 tvg-id="shandongweishi" tvg-name="山东卫视4K" tvg-logo="https://logo.laobaitv.net/山东卫视4K" group-title="卫视频道",山东卫视4K
 http://192.168.2.1:4022/rtp/239.3.1.144:3005
+#EXTINF:-1 tvg-id="guangdongweishi" tvg-name="广东卫视4K" tvg-logo="https://logo.laobaitv.net/广东卫视4K" group-title="卫视频道",广东卫视4K
+http://192.168.2.1:4022/rtp/239.3.1.27:2000
+#EXTINF:-1 tvg-id="shenzhenweishi" tvg-name="深圳卫视4K" tvg-logo="https://logo.laobaitv.net/深圳卫视4K" group-title="卫视频道",深圳卫视4K
+http://192.168.2.1:4022/rtp/239.3.1.28:2000
+#EXTINF:-1 tvg-id="sichuanweishi" tvg-name="四川卫视4K" tvg-logo="https://logo.laobaitv.net/四川卫视4K" group-title="卫视频道",四川卫视4K
+http://192.168.2.1:4022/rtp/239.3.1.131:3001
+#EXTINF:-1 tvg-id="beijingweishi" tvg-name="北京卫视" tvg-logo="https://logo.laobaitv.net/北京卫视" group-title="卫视频道",北京卫视高清
+http://192.168.2.1:4022/rtp/239.3.1.241:8000
+#EXTINF:-1 tvg-id="hunanweishi" tvg-name="湖南卫视" tvg-logo="https://logo.laobaitv.net/湖南卫视" group-title="卫视频道",湖南卫视高清
+http://192.168.2.1:4022/rtp/239.3.1.132:8012
+#EXTINF:-1 tvg-id="zhejiangweishi" tvg-name="浙江卫视" tvg-logo="https://logo.laobaitv.net/浙江卫视" group-title="卫视频道",浙江卫视高清
+http://192.168.2.1:4022/rtp/239.3.1.137:8036
+#EXTINF:-1 tvg-id="jiangsuweishi" tvg-name="江苏卫视" tvg-logo="https://logo.laobaitv.net/江苏卫视" group-title="卫视频道",江苏卫视高清
+http://192.168.2.1:4022/rtp/239.3.1.135:8028
+#EXTINF:-1 tvg-id="dongfangweishi" tvg-name="东方卫视" tvg-logo="https://logo.laobaitv.net/东方卫视" group-title="卫视频道",东方卫视高清
+http://192.168.2.1:4022/rtp/239.3.1.136:8032
+#EXTINF:-1 tvg-id="shandongweishi" tvg-name="山东卫视" tvg-logo="https://logo.laobaitv.net/山东卫视" group-title="卫视频道",山东卫视高清
+http://192.168.2.1:4022/rtp/239.3.1.209:8052
+#EXTINF:-1 tvg-id="guangdongweishi" tvg-name="广东卫视" tvg-logo="https://logo.laobaitv.net/广东卫视" group-title="卫视频道",广东卫视高清
+http://192.168.2.1:4022/rtp/239.3.1.142:8048
+#EXTINF:-1 tvg-id="shenzhenweishi" tvg-name="深圳卫视" tvg-logo="https://logo.laobaitv.net/深圳卫视" group-title="卫视频道",深圳卫视高清
+http://192.168.2.1:4022/rtp/239.3.1.134:8020
+#EXTINF:-1 tvg-id="sichuanweishi" tvg-name="四川卫视" tvg-logo="https://logo.laobaitv.net/四川卫视" group-title="卫视频道",四川卫视
+http://192.168.2.1:4022/rtp/239.3.1.202:8168
 #EXTINF:-1 tvg-id="anhuiweishi" tvg-name="安徽卫视" tvg-logo="https://logo.laobaitv.net/安徽卫视" group-title="卫视频道",安徽卫视
 http://192.168.2.1:4022/rtp/239.3.1.211:8064
 #EXTINF:-1 tvg-id="hubeiweishi" tvg-name="湖北卫视" tvg-logo="https://logo.laobaitv.net/湖北卫视" group-title="卫视频道",湖北卫视
 http://192.168.2.1:4022/rtp/239.3.1.138:8044
 #EXTINF:-1 tvg-id="dongnanweishi" tvg-name="东南卫视" tvg-logo="https://logo.laobaitv.net/东南卫视" group-title="卫视频道",东南卫视
 http://192.168.2.1:4022/rtp/239.3.1.156:8148
-#EXTINF:-1 tvg-id="guangdongweishi" tvg-name="广东卫视4K" tvg-logo="https://logo.laobaitv.net/广东卫视4K" group-title="卫视频道",广东卫视4K
-http://192.168.2.1:4022/rtp/239.3.1.27:2000
 #EXTINF:-1 tvg-id="liaoningweishi" tvg-name="辽宁卫视" tvg-logo="https://logo.laobaitv.net/辽宁卫视" group-title="卫视频道",辽宁卫视
 http://192.168.2.1:4022/rtp/239.3.1.210:8056
 #EXTINF:-1 tvg-id="heilongjiangweishi" tvg-name="黑龙江卫视" tvg-logo="https://logo.laobaitv.net/黑龙江卫视" group-title="卫视频道",黑龙江卫视
 http://192.168.2.1:4022/rtp/239.3.1.133:8016
-#EXTINF:-1 tvg-id="shenzhenweishi" tvg-name="深圳卫视4K" tvg-logo="https://logo.laobaitv.net/深圳卫视4K" group-title="卫视频道",深圳卫视4K
-http://192.168.2.1:4022/rtp/239.3.1.28:2000
 #EXTINF:-1 tvg-id="guizhouweishi" tvg-name="贵州卫视" tvg-logo="https://logo.laobaitv.net/贵州卫视" group-title="卫视频道",贵州卫视
 http://192.168.2.1:4022/rtp/239.3.1.149:8076
 #EXTINF:-1 tvg-id="tianjinweishi" tvg-name="天津卫视" tvg-logo="https://logo.laobaitv.net/天津卫视" group-title="卫视频道",天津卫视
@@ -86,8 +108,6 @@ http://192.168.2.1:4022/rtp/239.3.1.143:4120
 http://192.168.2.1:4022/rtp/239.3.1.26:8108
 #EXTINF:-1 tvg-id="xizangweishi" tvg-name="西藏卫视" tvg-logo="https://logo.laobaitv.net/西藏卫视" group-title="卫视频道",西藏卫视
 http://192.168.2.1:4022/rtp/239.3.1.166:8188
-#EXTINF:-1 tvg-id="sichuanweishi" tvg-name="四川卫视4K" tvg-logo="https://logo.laobaitv.net/四川卫视4K" group-title="卫视频道",四川卫视4K
-http://192.168.2.1:4022/rtp/239.3.1.131:3001
 #EXTINF:-1 tvg-id="henanweishi" tvg-name="河南卫视" tvg-logo="https://logo.laobaitv.net/河南卫视" group-title="卫视频道",河南卫视
 http://192.168.2.1:4022/rtp/239.3.1.50:8184
 #EXTINF:-1 tvg-id="shaanxiweishi" tvg-name="陕西卫视" tvg-logo="https://logo.laobaitv.net/陕西卫视" group-title="卫视频道",陕西卫视
@@ -110,8 +130,6 @@ http://192.168.2.1:4022/rtp/239.3.1.155:4120
 http://192.168.2.1:4022/rtp/239.3.1.168:8196
 ######卫视频道end######
 ######本地频道######
-#EXTINF:-1 tvg-id="beijingweishi" tvg-name="北京卫视4K" tvg-logo="https://logo.laobaitv.net/北京卫视4K" group-title="卫视频道",北京卫视4K
-http://192.168.2.1:4022/rtp/239.3.1.118:8001
 #EXTINF:-1 tvg-id="beijingxinwen" tvg-name="北京新闻" tvg-logo="https://logo.laobaitv.net/北京新闻" group-title="北京频道",北京新闻
 http://192.168.2.1:4022/rtp/239.3.1.159:8000
 #EXTINF:-1 tvg-id="beijingwenyi" tvg-name="北京文艺" tvg-logo="https://logo.laobaitv.net/北京文艺" group-title="北京频道",北京文艺
