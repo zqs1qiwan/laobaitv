@@ -269,7 +269,7 @@ rtp://239.3.1.214:4220
 #EXTINF:-1 tvg-id="睛彩竞技" tvg-name="睛彩竞技" tvg-logo="https://logo.laobaitv.net/睛彩竞技" group-title="睛彩",睛彩竞技
 rtp://239.3.1.125:8001
 #EXTINF:-1 tvg-id="睛彩篮球" tvg-name="睛彩篮球" tvg-logo="https://logo.laobaitv.net/睛彩篮球" group-title="睛彩",睛彩篮球
-http://192.168.2.1:4022/udp/239.3.1.126:8001
+udp://239.3.1.126:8001
 #EXTINF:-1 tvg-id="睛彩青少" tvg-name="睛彩青少" tvg-logo="https://logo.laobaitv.net/睛彩青少" group-title="睛彩",睛彩青少
 rtp://239.3.1.127:8001
 #EXTINF:-1 tvg-id="萌宠TV" tvg-name="萌宠TV" tvg-logo="https://logo.laobaitv.net/萌宠TV" group-title="其他频道",萌宠TV
