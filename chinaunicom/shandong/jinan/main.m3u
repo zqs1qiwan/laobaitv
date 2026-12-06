@@ -1,131 +1,131 @@
 #EXTM3U x-tvg-url="https://epg.laobaitv.net"
 ######央视频道######
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1 综合" tvg-logo="https://logo.laobaitv.net/CCTV1" group-title="央视频道",CCTV-1 综合
-http://192.168.2.1:4022/udp/239.253.242.77:8000
+http://192.168.2.1:4022/rtp/239.253.242.77:8000
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV-2 财经" tvg-logo="https://logo.laobaitv.net/CCTV2" group-title="央视频道",CCTV-2 财经
-http://192.168.2.1:4022/udp/239.253.242.232:8000
+http://192.168.2.1:4022/rtp/239.253.242.232:8000
 #EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV-3 综艺" tvg-logo="https://logo.laobaitv.net/CCTV3" group-title="央视频道",CCTV-3 综艺
-http://192.168.2.1:4022/udp/239.253.242.191:8000
+http://192.168.2.1:4022/rtp/239.253.242.191:8000
 #EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4 中文国际" tvg-logo="https://logo.laobaitv.net/CCTV4" group-title="央视频道",CCTV-4 中文国际
-http://192.168.2.1:4022/udp/239.253.242.111:8000
+http://192.168.2.1:4022/rtp/239.253.242.111:8000
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV-5 体育" tvg-logo="https://logo.laobaitv.net/CCTV5" group-title="央视频道",CCTV-5 体育
-http://192.168.2.1:4022/udp/239.253.242.192:8000
+http://192.168.2.1:4022/rtp/239.253.242.192:8000
 #EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV-5+ 体育赛事" tvg-logo="https://logo.laobaitv.net/CCTV5+" group-title="央视频道",CCTV-5+ 体育赛事
-http://192.168.2.1:4022/udp/239.253.242.80:8000
+http://192.168.2.1:4022/rtp/239.253.242.80:8000
 #EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6 电影" tvg-logo="https://logo.laobaitv.net/CCTV6" group-title="央视频道",CCTV-6 电影
-http://192.168.2.1:4022/udp/239.253.242.193:8000
+http://192.168.2.1:4022/rtp/239.253.242.193:8000
 #EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV-7 国防军事" tvg-logo="https://logo.laobaitv.net/CCTV7" group-title="央视频道",CCTV-7 国防军事
-http://192.168.2.1:4022/udp/239.253.242.233:8000
+http://192.168.2.1:4022/rtp/239.253.242.233:8000
 #EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV-8 电视剧" tvg-logo="https://logo.laobaitv.net/CCTV8" group-title="央视频道",CCTV-8 电视剧
-http://192.168.2.1:4022/udp/239.253.242.194:8000
+http://192.168.2.1:4022/rtp/239.253.242.194:8000
 #EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV-9 纪录" tvg-logo="https://logo.laobaitv.net/CCTV9" group-title="央视频道",CCTV-9 纪录
-http://192.168.2.1:4022/udp/239.253.242.79:8000
+http://192.168.2.1:4022/rtp/239.253.242.79:8000
 #EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV-10 科教" tvg-logo="https://logo.laobaitv.net/CCTV10" group-title="央视频道",CCTV-10 科教
-http://192.168.2.1:4022/udp/239.253.242.234:8000
+http://192.168.2.1:4022/rtp/239.253.242.234:8000
 #EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV-11 戏曲" tvg-logo="https://logo.laobaitv.net/CCTV11" group-title="央视频道",CCTV-11 戏曲
-http://192.168.2.1:4022/udp/239.253.242.169:8000
+http://192.168.2.1:4022/rtp/239.253.242.169:8000
 #EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV-12 社会与法" tvg-logo="https://logo.laobaitv.net/CCTV12" group-title="央视频道",CCTV-12 社会与法
-http://192.168.2.1:4022/udp/239.253.242.235:8000
+http://192.168.2.1:4022/rtp/239.253.242.235:8000
 #EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13 新闻" tvg-logo="https://logo.laobaitv.net/CCTV13" group-title="央视频道",CCTV-13 新闻
-http://192.168.2.1:4022/udp/239.253.242.175:8000
+http://192.168.2.1:4022/rtp/239.253.242.175:8000
 #EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV-14 少儿" tvg-logo="https://logo.laobaitv.net/CCTV14" group-title="央视频道",CCTV-14 少儿
-http://192.168.2.1:4022/udp/239.253.242.236:8000
+http://192.168.2.1:4022/rtp/239.253.242.236:8000
 #EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV-15 音乐" tvg-logo="https://logo.laobaitv.net/CCTV15" group-title="央视频道",CCTV-15 音乐
-http://192.168.2.1:4022/udp/239.253.242.170:8000
+http://192.168.2.1:4022/rtp/239.253.242.170:8000
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV-17 农业农村" tvg-logo="https://logo.laobaitv.net/CCTV17" group-title="央视频道",CCTV-17 农业农村
-http://192.168.2.1:4022/udp/239.253.242.168:8000
+http://192.168.2.1:4022/rtp/239.253.242.168:8000
 #EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV-4K 超高清" tvg-logo="https://logo.laobaitv.net/CCTV4K" group-title="央视频道",CCTV-4K 超高清
-http://192.168.2.1:4022/udp/239.253.242.122:8000
+http://192.168.2.1:4022/rtp/239.253.242.122:8000
 ######央视频道end######
 ######卫视频道######
 #EXTINF:-1 tvg-id="beijingweishi" tvg-name="北京卫视4K" tvg-logo="https://logo.laobaitv.net/北京卫视4K" group-title="卫视频道",北京卫视4K
-http://192.168.2.1:4022/udp/239.253.242.200:8000
+http://192.168.2.1:4022/rtp/239.253.242.200:8000
 #EXTINF:-1 tvg-id="zhejiangweishi" tvg-name="浙江卫视4K" tvg-logo="https://logo.laobaitv.net/浙江卫视4K" group-title="卫视频道",浙江卫视4K
-http://192.168.2.1:4022/udp/239.253.242.27:8000
+http://192.168.2.1:4022/rtp/239.253.242.27:8000
 #EXTINF:-1 tvg-id="hunanweishi" tvg-name="湖南卫视4K" tvg-logo="https://logo.laobaitv.net/湖南卫视4K" group-title="卫视频道",湖南卫视4K
-http://192.168.2.1:4022/udp/239.253.242.28:8000
+http://192.168.2.1:4022/rtp/239.253.242.28:8000
 #EXTINF:-1 tvg-id="jiangsuweishi" tvg-name="江苏卫视" tvg-logo="https://logo.laobaitv.net/江苏卫视" group-title="卫视频道",江苏卫视
-http://192.168.2.1:4022/udp/239.253.242.83:8000
+http://192.168.2.1:4022/rtp/239.253.242.83:8000
 #EXTINF:-1 tvg-id="dongfangweishi" tvg-name="东方卫视4K" tvg-logo="https://logo.laobaitv.net/东方卫视4K" group-title="卫视频道",东方卫视4K
-http://192.168.2.1:4022/udp/239.253.242.176:8000
+http://192.168.2.1:4022/rtp/239.253.242.176:8000
 #EXTINF:-1 tvg-id="beijingweishi" tvg-name="北京卫视" tvg-logo="https://logo.laobaitv.net/北京卫视" group-title="卫视频道",北京卫视
-http://192.168.2.1:4022/udp/239.253.242.85:8000
+http://192.168.2.1:4022/rtp/239.253.242.85:8000
 #EXTINF:-1 tvg-id="shandongweishi" tvg-name="山东卫视" tvg-logo="https://logo.laobaitv.net/山东卫视" group-title="卫视频道",山东卫视
-http://192.168.2.1:4022/udp/239.253.242.78:8000
+http://192.168.2.1:4022/rtp/239.253.242.78:8000
 #EXTINF:-1 tvg-id="guangdongweishi" tvg-name="广东卫视4K" tvg-logo="https://logo.laobaitv.net/广东卫视4K" group-title="卫视频道",广东卫视4K
-http://192.168.2.1:4022/udp/239.253.242.108:8000
+http://192.168.2.1:4022/rtp/239.253.242.108:8000
 #EXTINF:-1 tvg-id="shenzhenweishi" tvg-name="深圳卫视4K" tvg-logo="https://logo.laobaitv.net/深圳卫视4K" group-title="卫视频道",深圳卫视4K
-http://192.168.2.1:4022/udp/239.253.242.61:8000
+http://192.168.2.1:4022/rtp/239.253.242.61:8000
 #EXTINF:-1 tvg-id="anhuiweishi" tvg-name="安徽卫视" tvg-logo="https://logo.laobaitv.net/安徽卫视" group-title="卫视频道",安徽卫视
-http://192.168.2.1:4022/udp/239.253.242.87:8000
+http://192.168.2.1:4022/rtp/239.253.242.87:8000
 #EXTINF:-1 tvg-id="heilongjiangweishi" tvg-name="黑龙江卫视" tvg-logo="https://logo.laobaitv.net/黑龙江卫视" group-title="卫视频道",黑龙江卫视
-http://192.168.2.1:4022/udp/239.253.242.93:8000
+http://192.168.2.1:4022/rtp/239.253.242.93:8000
 #EXTINF:-1 tvg-id="hubeiweishi" tvg-name="湖北卫视" tvg-logo="https://logo.laobaitv.net/湖北卫视" group-title="卫视频道",湖北卫视
-http://192.168.2.1:4022/udp/239.253.242.88:8000
+http://192.168.2.1:4022/rtp/239.253.242.88:8000
 #EXTINF:-1 tvg-id="liaoningweishi" tvg-name="辽宁卫视" tvg-logo="https://logo.laobaitv.net/辽宁卫视" group-title="卫视频道",辽宁卫视
-http://192.168.2.1:4022/udp/239.253.242.92:8000
+http://192.168.2.1:4022/rtp/239.253.242.92:8000
 #EXTINF:-1 tvg-id="dongnanweishi" tvg-name="东南卫视" tvg-logo="https://logo.laobaitv.net/东南卫视" group-title="卫视频道",东南卫视
-http://192.168.2.1:4022/udp/239.253.242.105:8000
+http://192.168.2.1:4022/rtp/239.253.242.105:8000
 #EXTINF:-1 tvg-id="tianjinweishi" tvg-name="天津卫视" tvg-logo="https://logo.laobaitv.net/天津卫视" group-title="卫视频道",天津卫视
-http://192.168.2.1:4022/udp/239.253.242.89:8000
+http://192.168.2.1:4022/rtp/239.253.242.89:8000
 #EXTINF:-1 tvg-id="guizhouweishi" tvg-name="贵州卫视" tvg-logo="https://logo.laobaitv.net/贵州卫视" group-title="卫视频道",贵州卫视
-http://192.168.2.1:4022/udp/239.253.242.113:8000
+http://192.168.2.1:4022/rtp/239.253.242.113:8000
 #EXTINF:-1 tvg-id="jiangxiweishi" tvg-name="江西卫视" tvg-logo="https://logo.laobaitv.net/江西卫视" group-title="卫视频道",江西卫视
-http://192.168.2.1:4022/udp/239.253.242.47:8000
+http://192.168.2.1:4022/rtp/239.253.242.47:8000
 #EXTINF:-1 tvg-id="hebeiweishi" tvg-name="河北卫视" tvg-logo="https://logo.laobaitv.net/河北卫视" group-title="卫视频道",河北卫视
-http://192.168.2.1:4022/udp/239.253.242.112:8000
+http://192.168.2.1:4022/rtp/239.253.242.112:8000
 #EXTINF:-1 tvg-id="shaanxiweishi" tvg-name="陕西卫视" tvg-logo="https://logo.laobaitv.net/陕西卫视" group-title="卫视频道",陕西卫视
-http://192.168.2.1:4022/udp/239.253.242.49:8000
+http://192.168.2.1:4022/rtp/239.253.242.49:8000
 #EXTINF:-1 tvg-id="chongqingweishi" tvg-name="重庆卫视" tvg-logo="https://logo.laobaitv.net/重庆卫视" group-title="卫视频道",重庆卫视
-http://192.168.2.1:4022/udp/239.253.242.38:8000
+http://192.168.2.1:4022/rtp/239.253.242.38:8000
 #EXTINF:-1 tvg-id="zhongguojiaoyu1tai" tvg-name="中国教育电视台一频道" tvg-logo="https://logo.laobaitv.net/中国教育电视台一频道" group-title="央视频道",中国教育电视台一频道
-http://192.168.2.1:4022/udp/239.253.242.110:8000
+http://192.168.2.1:4022/rtp/239.253.242.110:8000
 #EXTINF:-1 tvg-id="hainanweishi" tvg-name="海南卫视" tvg-logo="https://logo.laobaitv.net/海南卫视" group-title="卫视频道",海南卫视
-http://192.168.2.1:4022/udp/239.253.242.179:8000
+http://192.168.2.1:4022/rtp/239.253.242.179:8000
 #EXTINF:-1 tvg-id="shanxiweishi" tvg-name="山西卫视" tvg-logo="https://logo.laobaitv.net/山西卫视" group-title="卫视频道",山西卫视
-http://192.168.2.1:4022/udp/239.253.242.48:8000
+http://192.168.2.1:4022/rtp/239.253.242.48:8000
 #EXTINF:-1 tvg-id="sichuanweishi" tvg-name="四川卫视4K" tvg-logo="https://logo.laobaitv.net/四川卫视4K" group-title="卫视频道",四川卫视4K
-http://192.168.2.1:4022/udp/239.253.242.123:8000
+http://192.168.2.1:4022/rtp/239.253.242.123:8000
 #EXTINF:-1 tvg-id="jilinweishi" tvg-name="吉林卫视" tvg-logo="https://logo.laobaitv.net/吉林卫视" group-title="卫视频道",吉林卫视
-http://192.168.2.1:4022/udp/239.253.242.173:8000
+http://192.168.2.1:4022/rtp/239.253.242.173:8000
 #EXTINF:-1 tvg-id="henanweishi" tvg-name="河南卫视" tvg-logo="https://logo.laobaitv.net/河南卫视" group-title="卫视频道",河南卫视
-http://192.168.2.1:4022/udp/239.253.242.190:8000
+http://192.168.2.1:4022/rtp/239.253.242.190:8000
 #EXTINF:-1 tvg-id="guangxiweishi" tvg-name="广西卫视" tvg-logo="https://logo.laobaitv.net/广西卫视" group-title="卫视频道",广西卫视
-http://192.168.2.1:4022/udp/239.253.242.197:8000
+http://192.168.2.1:4022/rtp/239.253.242.197:8000
 #EXTINF:-1 tvg-id="yunnanweishi" tvg-name="云南卫视" tvg-logo="https://logo.laobaitv.net/云南卫视" group-title="卫视频道",云南卫视
-http://192.168.2.1:4022/udp/239.253.242.196:8000
+http://192.168.2.1:4022/rtp/239.253.242.196:8000
 #EXTINF:-1 tvg-id="neimengguweishi" tvg-name="内蒙古卫视" tvg-logo="https://logo.laobaitv.net/内蒙古卫视" group-title="卫视频道",内蒙古卫视
-http://192.168.2.1:4022/udp/239.253.242.58:8000
+http://192.168.2.1:4022/rtp/239.253.242.58:8000
 #EXTINF:-1 tvg-id="qinghaiweishi" tvg-name="青海卫视" tvg-logo="https://logo.laobaitv.net/青海卫视" group-title="卫视频道",青海卫视
-http://192.168.2.1:4022/udp/239.253.242.195:8000
+http://192.168.2.1:4022/rtp/239.253.242.195:8000
 #EXTINF:-1 tvg-id="ningxiaweishi" tvg-name="宁夏卫视" tvg-logo="https://logo.laobaitv.net/宁夏卫视" group-title="卫视频道",宁夏卫视
-http://192.168.2.1:4022/udp/239.253.242.53:8000
+http://192.168.2.1:4022/rtp/239.253.242.53:8000
 #EXTINF:-1 tvg-id="xinjiangweishi" tvg-name="新疆卫视" tvg-logo="https://logo.laobaitv.net/新疆卫视" group-title="卫视频道",新疆卫视
-http://192.168.2.1:4022/udp/239.253.242.60:8000
+http://192.168.2.1:4022/rtp/239.253.242.60:8000
 #EXTINF:-1 tvg-id="xizangweishi" tvg-name="西藏卫视" tvg-logo="https://logo.laobaitv.net/西藏卫视" group-title="卫视频道",西藏卫视
-http://192.168.2.1:4022/udp/239.253.242.56:8000
+http://192.168.2.1:4022/rtp/239.253.242.56:8000
 #EXTINF:-1 tvg-id="gansuweishi" tvg-name="甘肃卫视" tvg-logo="https://logo.laobaitv.net/甘肃卫视" group-title="卫视频道",甘肃卫视
-http://192.168.2.1:4022/udp/239.253.242.176:8000
+http://192.168.2.1:4022/rtp/239.253.242.176:8000
 #EXTINF:-1 tvg-id="hainanweishi" tvg-name="海南卫视" tvg-logo="https://logo.laobaitv.net/海南卫视" group-title="卫视频道",海南卫视
-http://192.168.2.1:4022/udp/239.253.242.179:8000
+http://192.168.2.1:4022/rtp/239.253.242.179:8000
 #EXTINF:-1 tvg-id="shandongtiyu" tvg-name="山东体育休闲频道" tvg-logo="https://logo.laobaitv.net/山东体育休闲频道" group-title="山东频道",山东体育休闲频道
-http://192.168.2.1:4022/udp/239.253.242.22:8000
+http://192.168.2.1:4022/rtp/239.253.242.22:8000
 #EXTINF:-1 tvg-id="qiluweishi" tvg-name="齐鲁频道" tvg-logo="https://logo.laobaitv.net/齐鲁频道" group-title="山东频道",齐鲁频道
-http://192.168.2.1:4022/udp/239.253.242.114:8000
+http://192.168.2.1:4022/rtp/239.253.242.114:8000
 #EXTINF:-1 tvg-id="山东公共" tvg-name="山东公共" tvg-logo="https://logo.laobaitv.net/山东公共" group-title="山东",山东公共
-http://192.168.2.1:4022/udp/239.253.242.23:8000
+http://192.168.2.1:4022/rtp/239.253.242.23:8000
 #EXTINF:-1 tvg-id="shandongzongyi" tvg-name="山东综艺频道" tvg-logo="https://logo.laobaitv.net/山东综艺频道" group-title="山东频道",山东综艺频道
-http://192.168.2.1:4022/udp/239.253.242.159:8000
+http://192.168.2.1:4022/rtp/239.253.242.159:8000
 #EXTINF:-1 tvg-id="shandongshenghuo" tvg-name="山东生活频道" tvg-logo="https://logo.laobaitv.net/山东生活频道" group-title="山东频道",山东生活频道
-http://192.168.2.1:4022/udp/239.253.242.151:8000
+http://192.168.2.1:4022/rtp/239.253.242.151:8000
 #EXTINF:-1 tvg-id="山东影视" tvg-name="山东影视" tvg-logo="https://logo.laobaitv.net/山东影视" group-title="山东",山东影视
-http://192.168.2.1:4022/udp/239.253.242.160:8000
+http://192.168.2.1:4022/rtp/239.253.242.160:8000
 #EXTINF:-1 tvg-id="shandongshaoer" tvg-name="山东少儿频道" tvg-logo="https://logo.laobaitv.net/山东少儿频道" group-title="山东频道",山东少儿频道
-http://192.168.2.1:4022/udp/239.253.242.25:8000
+http://192.168.2.1:4022/rtp/239.253.242.25:8000
 #EXTINF:-1 tvg-id="shandongnongke" tvg-name="山东农科频道" tvg-logo="https://logo.laobaitv.net/山东农科频道" group-title="山东频道",山东农科频道
-http://192.168.2.1:4022/udp/239.253.242.24:8000
+http://192.168.2.1:4022/rtp/239.253.242.24:8000
 #EXTINF:-1 tvg-id="shandongjiaoyu" tvg-name="山东教育" tvg-logo="https://logo.laobaitv.net/山东教育" group-title="山东频道",山东教育
-http://192.168.2.1:4022/udp/239.253.242.59:8000
+http://192.168.2.1:4022/rtp/239.253.242.59:8000
 ######卫视频道end######
 ######互联网直播频道######
 #EXTINF:-1 tvg-id="fenghuangzhongwen" tvg-name="凤凰中文台" tvg-logo="https://logo.laobaitv.net/凤凰中文台" group-title="港澳台",凤凰中文台
@@ -197,77 +197,77 @@ https://play.redbull.com/main/v1/rbtv/en_US/cn/personal_computer/http/rrn:conten
 https://cloudflare.tv/hls/live.m3u8
 ######互联网直播频道end######
 #EXTINF:-1 tvg-id="QTV动画" tvg-name="QTV动画" tvg-logo="https://logo.laobaitv.net/QTV动画" group-title="山东",QTV动画
-http://192.168.2.1:4022/udp/239.253.242.229:8000
+http://192.168.2.1:4022/rtp/239.253.242.229:8000
 #EXTINF:-1 tvg-id="QTV足球" tvg-name="QTV足球" tvg-logo="https://logo.laobaitv.net/QTV足球" group-title="山东",QTV足球
-http://192.168.2.1:4022/udp/239.253.242.204:8000
+http://192.168.2.1:4022/rtp/239.253.242.204:8000
 #EXTINF:-1 tvg-id="QTV影视1" tvg-name="QTV影视1" tvg-logo="https://logo.laobaitv.net/QTV影视1" group-title="山东",QTV影视1
-http://192.168.2.1:4022/udp/239.253.242.210:8000
+http://192.168.2.1:4022/rtp/239.253.242.210:8000
 #EXTINF:-1 tvg-id="QTV影视1" tvg-name="QTV影视1" tvg-logo="https://logo.laobaitv.net/QTV影视1" group-title="山东",QTV影视1
-http://192.168.2.1:4022/udp/239.253.242.212:8000
+http://192.168.2.1:4022/rtp/239.253.242.212:8000
 #EXTINF:-1 tvg-id="QTV影视1" tvg-name="QTV影视1" tvg-logo="https://logo.laobaitv.net/QTV影视1" group-title="山东",QTV影视1
-http://192.168.2.1:4022/udp/239.253.242.216:8000
+http://192.168.2.1:4022/rtp/239.253.242.216:8000
 #EXTINF:-1 tvg-id="QTV影视1" tvg-name="QTV影视1" tvg-logo="https://logo.laobaitv.net/QTV影视1" group-title="山东",QTV影视1
-http://192.168.2.1:4022/udp/239.253.242.218:8000
+http://192.168.2.1:4022/rtp/239.253.242.218:8000
 #EXTINF:-1 tvg-id="QTV影视2" tvg-name="QTV影视2" tvg-logo="https://logo.laobaitv.net/QTV影视2" group-title="山东",QTV影视2
-http://192.168.2.1:4022/udp/239.253.242.220:8000
+http://192.168.2.1:4022/rtp/239.253.242.220:8000
 #EXTINF:-1 tvg-id="QTV影视3" tvg-name="QTV影视3" tvg-logo="https://logo.laobaitv.net/QTV影视3" group-title="山东",QTV影视3
-http://192.168.2.1:4022/udp/239.253.242.221:8000
+http://192.168.2.1:4022/rtp/239.253.242.221:8000
 #EXTINF:-1 tvg-id="QTV2720P" tvg-name="QTV2 720P" tvg-logo="https://logo.laobaitv.net/QTV2720P" group-title="山东",QTV2 720P
-http://192.168.2.1:4022/udp/239.253.242.250:8000
+http://192.168.2.1:4022/rtp/239.253.242.250:8000
 #EXTINF:-1 tvg-id="张店" tvg-name="张店" tvg-logo="https://logo.laobaitv.net/张店" group-title="淄博",张店
-http://192.168.2.1:4022/udp/239.253.242.251:8000
+http://192.168.2.1:4022/rtp/239.253.242.251:8000
 #EXTINF:-1 tvg-id="zibominsheng" tvg-name="淄博民生频道" tvg-logo="https://logo.laobaitv.net/淄博民生频道" group-title="山东频道",淄博民生频道
-http://192.168.2.1:4022/udp/239.253.242.252:8000
+http://192.168.2.1:4022/rtp/239.253.242.252:8000
 #EXTINF:-1 tvg-id="淄博影视" tvg-name="淄博影视" tvg-logo="https://logo.laobaitv.net/淄博影视" group-title="淄博",淄博影视
-http://192.168.2.1:4022/udp/239.253.242.241:8000
+http://192.168.2.1:4022/rtp/239.253.242.241:8000
 #EXTINF:-1 tvg-id="zibonewszonghe" tvg-name="淄博新闻综合" tvg-logo="https://logo.laobaitv.net/淄博新闻综合" group-title="山东频道",淄博新闻综合
-http://192.168.2.1:4022/udp/239.253.242.253:8000
+http://192.168.2.1:4022/rtp/239.253.242.253:8000
 #EXTINF:-1 tvg-id="QTV6" tvg-name="QTV6" tvg-logo="https://logo.laobaitv.net/QTV6" group-title="山东",QTV6
-http://192.168.2.1:4022/udp/239.253.242.254:8000
+http://192.168.2.1:4022/rtp/239.253.242.254:8000
 #EXTINF:-1 tvg-id="胶州电视台" tvg-name="胶州电视台" tvg-logo="https://logo.laobaitv.net/胶州电视台" group-title="山东",胶州电视台
-http://192.168.2.1:4022/udp/239.253.242.246:8000
+http://192.168.2.1:4022/rtp/239.253.242.246:8000
 #EXTINF:-1 tvg-id="城阳电视台" tvg-name="城阳电视台" tvg-logo="https://logo.laobaitv.net/城阳电视台" group-title="山东",城阳电视台
-http://192.168.2.1:4022/udp/239.253.242.239:8000
+http://192.168.2.1:4022/rtp/239.253.242.239:8000
 #EXTINF:-1 tvg-id="平度电视台" tvg-name="平度电视台" tvg-logo="https://logo.laobaitv.net/平度电视台" group-title="山东",平度电视台
-http://192.168.2.1:4022/udp/239.253.242.248:8000
+http://192.168.2.1:4022/rtp/239.253.242.248:8000
 #EXTINF:-1 tvg-id="莱西综合" tvg-name="莱西综合" tvg-logo="https://logo.laobaitv.net/莱西综合" group-title="山东",莱西综合
-http://192.168.2.1:4022/udp/239.253.242.247:8000
+http://192.168.2.1:4022/rtp/239.253.242.247:8000
 #EXTINF:-1 tvg-id="jinyingkatong" tvg-name="金鹰卡通" tvg-logo="https://logo.laobaitv.net/金鹰卡通" group-title="其他频道",金鹰卡通
-http://192.168.2.1:4022/udp/239.253.242.62:8000
+http://192.168.2.1:4022/rtp/239.253.242.62:8000
 #EXTINF:-1 tvg-id="kakushaoer" tvg-name="卡酷少儿" tvg-logo="https://logo.laobaitv.net/卡酷少儿" group-title="北京频道",卡酷少儿
-http://192.168.2.1:4022/udp/239.253.242.66:8000
+http://192.168.2.1:4022/rtp/239.253.242.66:8000
 #EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="https://logo.laobaitv.net/优漫卡通" group-title="少儿",优漫卡通
-http://192.168.2.1:4022/udp/239.253.242.64:8000
+http://192.168.2.1:4022/rtp/239.253.242.64:8000
 #EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="https://logo.laobaitv.net/哈哈炫动" group-title="少儿",哈哈炫动
-http://192.168.2.1:4022/udp/239.253.242.63:8000
+http://192.168.2.1:4022/rtp/239.253.242.63:8000
 #EXTINF:-1 tvg-id="jinyingjishi" tvg-name="金鹰纪实" tvg-logo="https://logo.laobaitv.net/金鹰纪实" group-title="其他频道",金鹰纪实
-http://192.168.2.1:4022/udp/239.253.242.103:8000
+http://192.168.2.1:4022/rtp/239.253.242.103:8000
 #EXTINF:-1 tvg-id="beijingjishikejiao" tvg-name="北京纪实科教" tvg-logo="https://logo.laobaitv.net/北京纪实科教" group-title="北京频道",北京纪实科教
-http://192.168.2.1:4022/udp/239.253.242.165:8000
+http://192.168.2.1:4022/rtp/239.253.242.165:8000
 #EXTINF:-1 tvg-id="上海纪实" tvg-name="上海纪实" tvg-logo="https://logo.laobaitv.net/上海纪实" group-title="纪实与电影",上海纪实
-http://192.168.2.1:4022/udp/239.253.242.81:8000
+http://192.168.2.1:4022/rtp/239.253.242.81:8000
 #EXTINF:-1 tvg-id="chcjiatingdianying" tvg-name="CHC 家庭电影" tvg-logo="https://logo.laobaitv.net/CHC家庭电影" group-title="其他频道",CHC 家庭电影
-http://192.168.2.1:4022/udp/239.253.242.152:8000
+http://192.168.2.1:4022/rtp/239.253.242.152:8000
 #EXTINF:-1 tvg-id="chcdongzuodianying" tvg-name="CHC 动作电影" tvg-logo="https://logo.laobaitv.net/CHC动作电影" group-title="其他频道",CHC 动作电影
-http://192.168.2.1:4022/udp/239.253.242.153:8000
+http://192.168.2.1:4022/rtp/239.253.242.153:8000
 #EXTINF:-1 tvg-id="chcgaoqingdianying" tvg-name="CHC 影迷电影" tvg-logo="https://logo.laobaitv.net/CHC影迷电影" group-title="其他频道",CHC 影迷电影
-http://192.168.2.1:4022/udp/239.253.242.154:8000
+http://192.168.2.1:4022/rtp/239.253.242.154:8000
 #EXTINF:-1 tvg-id="海看热播" tvg-name="海看热播" tvg-logo="https://logo.laobaitv.net/海看热播" group-title="海看HD",海看热播
-http://192.168.2.1:4022/udp/239.253.242.94:8000
+http://192.168.2.1:4022/rtp/239.253.242.94:8000
 #EXTINF:-1 tvg-id="海看大片" tvg-name="海看大片" tvg-logo="https://logo.laobaitv.net/海看大片" group-title="海看HD",海看大片
-http://192.168.2.1:4022/udp/239.253.242.97:8000
+http://192.168.2.1:4022/rtp/239.253.242.97:8000
 #EXTINF:-1 tvg-id="海看剧场" tvg-name="海看剧场" tvg-logo="https://logo.laobaitv.net/海看剧场" group-title="海看HD",海看剧场
-http://192.168.2.1:4022/udp/239.253.242.98:8000
+http://192.168.2.1:4022/rtp/239.253.242.98:8000
 #EXTINF:-1 tvg-id="海看爱宠" tvg-name="海看爱宠" tvg-logo="https://logo.laobaitv.net/海看爱宠" group-title="海看HD",海看爱宠
-http://192.168.2.1:4022/udp/239.253.242.96:8000
+http://192.168.2.1:4022/rtp/239.253.242.96:8000
 #EXTINF:-1 tvg-id="海看少儿" tvg-name="海看少儿" tvg-logo="https://logo.laobaitv.net/海看少儿" group-title="海看HD",海看少儿
-http://192.168.2.1:4022/udp/239.253.242.99:8000
+http://192.168.2.1:4022/rtp/239.253.242.99:8000
 #EXTINF:-1 tvg-id="海看电竞" tvg-name="海看电竞" tvg-logo="https://logo.laobaitv.net/海看电竞" group-title="海看HD",海看电竞
-http://192.168.2.1:4022/udp/239.253.242.115:8000
+http://192.168.2.1:4022/rtp/239.253.242.115:8000
 #EXTINF:-1 tvg-id="海看" tvg-name="海看" tvg-logo="https://logo.laobaitv.net/海看" group-title="海看HD",海看4K
-http://192.168.2.1:4022/udp/239.253.242.101:8000
+http://192.168.2.1:4022/rtp/239.253.242.101:8000
 #EXTINF:-1 tvg-id="爱上" tvg-name="爱上" tvg-logo="https://logo.laobaitv.net/爱上" group-title="海看HD",爱上4K
-http://192.168.2.1:4022/udp/239.253.242.102:8000
+http://192.168.2.1:4022/rtp/239.253.242.102:8000
 #EXTINF:-1 tvg-id="凤凰卫视中文台" tvg-name="凤凰卫视中文台" tvg-logo="https://logo.laobaitv.net/凤凰卫视中文台" group-title="香港",凤凰卫视中文台
 http://hdtv.lzu6.edu.cn/hls/fhzw.m3u8
 #EXTINF:-1 tvg-id="凤凰卫视资讯台" tvg-name="凤凰卫视资讯台" tvg-logo="https://logo.laobaitv.net/凤凰卫视资讯台" group-title="香港",凤凰卫视资讯台
@@ -275,34 +275,34 @@ http://hdtv.lzu6.edu.cn/hls/fhzx.m3u8
 #EXTINF:-1 tvg-id="CHANNEL[V]" tvg-name="CHANNEL[V]" tvg-logo="https://logo.laobaitv.net/CHANNEL[V]" group-title="香港",CHANNEL[V]
 http://hdtv.lzu6.edu.cn/hls/channelv.m3u8
 #EXTINF:-1 tvg-id="IPTV5+" tvg-name="IPTV5+" tvg-logo="https://logo.laobaitv.net/IPTV5+" group-title="IPTV系列",IPTV5+
-http://192.168.2.1:4022/udp/239.253.242.109:8000
+http://192.168.2.1:4022/rtp/239.253.242.109:8000
 #EXTINF:-1 tvg-id="IPTV3+" tvg-name="IPTV3+" tvg-logo="https://logo.laobaitv.net/IPTV3+" group-title="IPTV系列",IPTV3+
-http://192.168.2.1:4022/udp/239.253.242.129:8000
+http://192.168.2.1:4022/rtp/239.253.242.129:8000
 #EXTINF:-1 tvg-id="IPTV6+" tvg-name="IPTV6+" tvg-logo="https://logo.laobaitv.net/IPTV6+" group-title="IPTV系列",IPTV6+
-http://192.168.2.1:4022/udp/239.253.242.128:8000
+http://192.168.2.1:4022/rtp/239.253.242.128:8000
 #EXTINF:-1 tvg-id="IPTV8+" tvg-name="IPTV8+" tvg-logo="https://logo.laobaitv.net/IPTV8+" group-title="IPTV系列",IPTV8+
-http://192.168.2.1:4022/udp/239.253.242.132:8000
+http://192.168.2.1:4022/rtp/239.253.242.132:8000
 #EXTINF:-1 tvg-id="IPTV经典电影" tvg-name="IPTV经典电影" tvg-logo="https://logo.laobaitv.net/IPTV经典电影" group-title="IPTV系列",IPTV经典电影
-http://192.168.2.1:4022/udp/239.253.242.126:8000
+http://192.168.2.1:4022/rtp/239.253.242.126:8000
 #EXTINF:-1 tvg-id="iptvrebojuchang" tvg-name="IPTV热播剧场" tvg-logo="https://logo.laobaitv.net/IPTV热播剧场" group-title="其他频道",IPTV热播剧场
-http://192.168.2.1:4022/udp/239.253.242.125:8000
+http://192.168.2.1:4022/rtp/239.253.242.125:8000
 #EXTINF:-1 tvg-id="iptvshaoerdonghua" tvg-name="IPTV少儿动画" tvg-logo="https://logo.laobaitv.net/IPTV少儿动画" group-title="其他频道",IPTV少儿动画
-http://192.168.2.1:4022/udp/239.253.242.127:8000
+http://192.168.2.1:4022/rtp/239.253.242.127:8000
 #EXTINF:-1 tvg-id="iptvmeilishishang" tvg-name="IPTV魅力时尚" tvg-logo="https://logo.laobaitv.net/IPTV魅力时尚" group-title="其他频道",IPTV魅力时尚
-http://192.168.2.1:4022/udp/239.253.242.130:8000
+http://192.168.2.1:4022/rtp/239.253.242.130:8000
 #EXTINF:-1 tvg-id="IPTV收视指南" tvg-name="IPTV收视指南" tvg-logo="https://logo.laobaitv.net/IPTV收视指南" group-title="IPTV系列",IPTV收视指南
-http://192.168.2.1:4022/udp/239.253.242.124:8000
+http://192.168.2.1:4022/rtp/239.253.242.124:8000
 #EXTINF:-1 tvg-id="IPTV谍战剧场" tvg-name="IPTV谍战剧场" tvg-logo="https://logo.laobaitv.net/IPTV谍战剧场" group-title="IPTV系列",IPTV谍战剧场
-http://192.168.2.1:4022/udp/239.253.242.135:8000
+http://192.168.2.1:4022/rtp/239.253.242.135:8000
 #EXTINF:-1 tvg-id="IPTV相声小品" tvg-name="IPTV相声小品" tvg-logo="https://logo.laobaitv.net/IPTV相声小品" group-title="IPTV系列",IPTV相声小品
-http://192.168.2.1:4022/udp/239.253.242.136:8000
+http://192.168.2.1:4022/rtp/239.253.242.136:8000
 #EXTINF:-1 tvg-id="IPTV野外" tvg-name="IPTV野外" tvg-logo="https://logo.laobaitv.net/IPTV野外" group-title="IPTV系列",IPTV野外
-http://192.168.2.1:4022/udp/239.253.242.137:8000
+http://192.168.2.1:4022/rtp/239.253.242.137:8000
 #EXTINF:-1 tvg-id="IPTV法治" tvg-name="IPTV法治" tvg-logo="https://logo.laobaitv.net/IPTV法治" group-title="IPTV系列",IPTV法治
-http://192.168.2.1:4022/udp/239.253.242.138:8000
+http://192.168.2.1:4022/rtp/239.253.242.138:8000
 #EXTINF:-1 tvg-id="音乐现场" tvg-name="音乐现场" tvg-logo="https://logo.laobaitv.net/音乐现场" group-title="IPTV系列",音乐现场
-http://192.168.2.1:4022/udp/239.253.242.202:8000
+http://192.168.2.1:4022/rtp/239.253.242.202:8000
 #EXTINF:-1 tvg-id="电竞体育赛事" tvg-name="电竞体育赛事" tvg-logo="https://logo.laobaitv.net/电竞体育赛事" group-title="IPTV系列",电竞体育赛事
-http://192.168.2.1:4022/udp/239.253.242.172:8000
+http://192.168.2.1:4022/rtp/239.253.242.172:8000
 #EXTINF:-1 tvg-id="综合测试" tvg-name="综合测试" tvg-logo="https://logo.laobaitv.net/综合测试" group-title="IPTV系列",综合测试
-http://192.168.2.1:4022/udp/239.253.242.167:8000
+http://192.168.2.1:4022/rtp/239.253.242.167:8000

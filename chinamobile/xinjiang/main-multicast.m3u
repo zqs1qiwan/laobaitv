@@ -1,183 +1,183 @@
 #EXTM3U x-tvg-url="https://epg.laobaitv.net"
 ######央视频道######
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1 综合" tvg-logo="https://logo.laobaitv.net/CCTV1" group-title="央视频道",CCTV-1 综合
-udp://224.168.45.220:8000
+rtp://224.168.45.220:8000
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV-2 财经" tvg-logo="https://logo.laobaitv.net/CCTV2" group-title="央视频道",CCTV-2 财经
-udp://224.168.45.221:8000
+rtp://224.168.45.221:8000
 #EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV-3 综艺" tvg-logo="https://logo.laobaitv.net/CCTV3" group-title="央视频道",CCTV-3 综艺
-udp://224.168.45.105:8000
+rtp://224.168.45.105:8000
 #EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4 中文国际" tvg-logo="https://logo.laobaitv.net/CCTV4" group-title="央视频道",CCTV-4 中文国际
-udp://224.168.45.222:8000
+rtp://224.168.45.222:8000
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV-5 体育" tvg-logo="https://logo.laobaitv.net/CCTV5" group-title="央视频道",CCTV-5 体育
-udp://224.168.45.106:8000
+rtp://224.168.45.106:8000
 #EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV-5+ 体育赛事" tvg-logo="https://logo.laobaitv.net/CCTV5+" group-title="央视频道",CCTV-5+ 体育赛事
-udp://224.168.45.223:8000
+rtp://224.168.45.223:8000
 #EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6 电影" tvg-logo="https://logo.laobaitv.net/CCTV6" group-title="央视频道",CCTV-6 电影
-udp://224.168.45.107:8000
+rtp://224.168.45.107:8000
 #EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV-7 国防军事" tvg-logo="https://logo.laobaitv.net/CCTV7" group-title="央视频道",CCTV-7 国防军事
-udp://224.168.45.224:8000
+rtp://224.168.45.224:8000
 #EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV-8 电视剧" tvg-logo="https://logo.laobaitv.net/CCTV8" group-title="央视频道",CCTV-8 电视剧
-udp://224.168.45.108:8000
+rtp://224.168.45.108:8000
 #EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV-9 纪录" tvg-logo="https://logo.laobaitv.net/CCTV9" group-title="央视频道",CCTV-9 纪录
-udp://224.168.45.225:8000
+rtp://224.168.45.225:8000
 #EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV-10 科教" tvg-logo="https://logo.laobaitv.net/CCTV10" group-title="央视频道",CCTV-10 科教
-udp://224.168.45.226:8000
+rtp://224.168.45.226:8000
 #EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV-11 戏曲" tvg-logo="https://logo.laobaitv.net/CCTV11" group-title="央视频道",CCTV-11 戏曲
-udp://224.168.47.15:8000
+rtp://224.168.47.15:8000
 #EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV-12 社会与法" tvg-logo="https://logo.laobaitv.net/CCTV12" group-title="央视频道",CCTV-12 社会与法
-udp://224.168.45.227:8000
+rtp://224.168.45.227:8000
 #EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13 新闻" tvg-logo="https://logo.laobaitv.net/CCTV13" group-title="央视频道",CCTV-13 新闻
-udp://224.168.47.46:8000
+rtp://224.168.47.46:8000
 #EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV-14 少儿" tvg-logo="https://logo.laobaitv.net/CCTV14" group-title="央视频道",CCTV-14 少儿
-udp://224.168.45.228:8000
+rtp://224.168.45.228:8000
 #EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV-15 音乐" tvg-logo="https://logo.laobaitv.net/CCTV15" group-title="央视频道",CCTV-15 音乐
-udp://224.168.47.18:8000
+rtp://224.168.47.18:8000
 #EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV-16 奥林匹克" tvg-logo="https://logo.laobaitv.net/CCTV16" group-title="央视频道",CCTV-16 奥林匹克
-udp://224.168.47.113:8000
+rtp://224.168.47.113:8000
 #EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV-16 奥林匹克4K" tvg-logo="https://logo.laobaitv.net/CCTV16" group-title="央视频道",CCTV-16 奥林匹克4K
-udp://224.168.47.134:8000
+rtp://224.168.47.134:8000
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV-17 农业农村" tvg-logo="https://logo.laobaitv.net/CCTV17" group-title="央视频道",CCTV-17 农业农村
-udp://224.168.47.7:8000
+rtp://224.168.47.7:8000
 #EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV-4K 超高清" tvg-logo="https://logo.laobaitv.net/CCTV4K" group-title="央视频道",CCTV-4K 超高清
-udp://224.168.47.250:8000
+rtp://224.168.47.250:8000
 ######央视频道end######
 ######卫视频道######
 #EXTINF:-1 tvg-id="beijingweishi" tvg-name="北京卫视" tvg-logo="https://logo.laobaitv.net/北京卫视" group-title="卫视频道",北京卫视
-udp://224.168.45.94:8000
+rtp://224.168.45.94:8000
 #EXTINF:-1 tvg-id="beijingweishi" tvg-name="北京卫视4K" tvg-logo="https://logo.laobaitv.net/北京卫视4K" group-title="卫视频道",北京卫视4K
-udp://224.168.45.218:8000
+rtp://224.168.45.218:8000
 #EXTINF:-1 tvg-id="guangdongweishi" tvg-name="广东卫视4K" tvg-logo="https://logo.laobaitv.net/广东卫视4K" group-title="卫视频道",广东卫视4K
-udp://224.168.47.237:8000
+rtp://224.168.47.237:8000
 #EXTINF:-1 tvg-id="shenzhenweishi" tvg-name="深圳卫视4K" tvg-logo="https://logo.laobaitv.net/深圳卫视4K" group-title="卫视频道",深圳卫视4K
-udp://224.168.47.238:8000
+rtp://224.168.47.238:8000
 #EXTINF:-1 tvg-id="hunanweishi" tvg-name="湖南卫视4K" tvg-logo="https://logo.laobaitv.net/湖南卫视4K" group-title="卫视频道",湖南卫视4K
-udp://224.168.47.244:8000
+rtp://224.168.47.244:8000
 #EXTINF:-1 tvg-id="zhejiangweishi" tvg-name="浙江卫视4K" tvg-logo="https://logo.laobaitv.net/浙江卫视4K" group-title="卫视频道",浙江卫视4K
-udp://224.168.47.245:8000
+rtp://224.168.47.245:8000
 #EXTINF:-1 tvg-id="jiangsuweishi" tvg-name="江苏卫视4K" tvg-logo="https://logo.laobaitv.net/江苏卫视4K" group-title="卫视频道",江苏卫视4K
-udp://224.168.47.246:8000
+rtp://224.168.47.246:8000
 #EXTINF:-1 tvg-id="shandongweishi" tvg-name="山东卫视4K" tvg-logo="https://logo.laobaitv.net/山东卫视4K" group-title="卫视频道",山东卫视4K
-udp://224.168.47.247:8000
+rtp://224.168.47.247:8000
 #EXTINF:-1 tvg-id="dongfangweishi" tvg-name="东方卫视4K" tvg-logo="https://logo.laobaitv.net/东方卫视4K" group-title="卫视频道",东方卫视4K
-udp://224.168.47.248:8000
+rtp://224.168.47.248:8000
 #EXTINF:-1 tvg-id="sichuanweishi" tvg-name="四川卫视4K" tvg-logo="https://logo.laobaitv.net/四川卫视4K" group-title="卫视频道",四川卫视4K
-udp://224.168.47.249:8000
+rtp://224.168.47.249:8000
 #EXTINF:-1 tvg-id="xinjiangweishi" tvg-name="新疆卫视" tvg-logo="https://logo.laobaitv.net/新疆卫视" group-title="卫视频道",新疆卫视
-udp://224.168.47.101:8000
+rtp://224.168.47.101:8000
 #EXTINF:-1 tvg-id="hunanweishi" tvg-name="湖南卫视" tvg-logo="https://logo.laobaitv.net/湖南卫视" group-title="卫视频道",湖南卫视
-udp://224.168.45.93:8000
+rtp://224.168.45.93:8000
 #EXTINF:-1 tvg-id="dongfangweishi" tvg-name="东方卫视" tvg-logo="https://logo.laobaitv.net/东方卫视" group-title="卫视频道",东方卫视
-udp://224.168.45.97:8000
+rtp://224.168.45.97:8000
 #EXTINF:-1 tvg-id="jiangsuweishi" tvg-name="江苏卫视" tvg-logo="https://logo.laobaitv.net/江苏卫视" group-title="卫视频道",江苏卫视
-udp://224.168.45.95:8000
+rtp://224.168.45.95:8000
 #EXTINF:-1 tvg-id="zhejiangweishi" tvg-name="浙江卫视" tvg-logo="https://logo.laobaitv.net/浙江卫视" group-title="卫视频道",浙江卫视
-udp://224.168.45.90:8000
+rtp://224.168.45.90:8000
 #EXTINF:-1 tvg-id="hebeiweishi" tvg-name="河北卫视" tvg-logo="https://logo.laobaitv.net/河北卫视" group-title="卫视频道",河北卫视
-udp://224.168.45.191:8000
+rtp://224.168.45.191:8000
 #EXTINF:-1 tvg-id="tianjinweishi" tvg-name="天津卫视" tvg-logo="https://logo.laobaitv.net/天津卫视" group-title="卫视频道",天津卫视
-udp://224.168.45.102:8000
+rtp://224.168.45.102:8000
 #EXTINF:-1 tvg-id="henanweishi" tvg-name="河南卫视" tvg-logo="https://logo.laobaitv.net/河南卫视" group-title="卫视频道",河南卫视
-udp://224.168.47.8:8000
+rtp://224.168.47.8:8000
 #EXTINF:-1 tvg-id="heilongjiangweishi" tvg-name="黑龙江卫视" tvg-logo="https://logo.laobaitv.net/黑龙江卫视" group-title="卫视频道",黑龙江卫视
-udp://224.168.45.91:8000
+rtp://224.168.45.91:8000
 #EXTINF:-1 tvg-id="hubeiweishi" tvg-name="湖北卫视" tvg-logo="https://logo.laobaitv.net/湖北卫视" group-title="卫视频道",湖北卫视
-udp://224.168.45.96:8000
+rtp://224.168.45.96:8000
 #EXTINF:-1 tvg-id="shandongweishi" tvg-name="山东卫视" tvg-logo="https://logo.laobaitv.net/山东卫视" group-title="卫视频道",山东卫视
-udp://224.168.45.92:8000
+rtp://224.168.45.92:8000
 #EXTINF:-1 tvg-id="jilinweishi" tvg-name="吉林卫视" tvg-logo="https://logo.laobaitv.net/吉林卫视" group-title="卫视频道",吉林卫视
-udp://224.168.45.170:8000
+rtp://224.168.45.170:8000
 #EXTINF:-1 tvg-id="shenzhenweishi" tvg-name="深圳卫视" tvg-logo="https://logo.laobaitv.net/深圳卫视" group-title="卫视频道",深圳卫视
-udp://224.168.45.98:8000
+rtp://224.168.45.98:8000
 #EXTINF:-1 tvg-id="guangdongweishi" tvg-name="广东卫视" tvg-logo="https://logo.laobaitv.net/广东卫视" group-title="卫视频道",广东卫视
-udp://224.168.45.99:8000
+rtp://224.168.45.99:8000
 #EXTINF:-1 tvg-id="chongqingweishi" tvg-name="重庆卫视" tvg-logo="https://logo.laobaitv.net/重庆卫视" group-title="卫视频道",重庆卫视
-udp://224.168.45.101:8000
+rtp://224.168.45.101:8000
 #EXTINF:-1 tvg-id="guizhouweishi" tvg-name="贵州卫视" tvg-logo="https://logo.laobaitv.net/贵州卫视" group-title="卫视频道",贵州卫视
-udp://224.168.45.190:8000
+rtp://224.168.45.190:8000
 #EXTINF:-1 tvg-id="yunnanweishi" tvg-name="云南卫视" tvg-logo="https://logo.laobaitv.net/云南卫视" group-title="卫视频道",云南卫视
-udp://224.168.47.25:8000
+rtp://224.168.47.25:8000
 #EXTINF:-1 tvg-id="guangxiweishi" tvg-name="广西卫视" tvg-logo="https://logo.laobaitv.net/广西卫视" group-title="卫视频道",广西卫视
-udp://224.168.47.65:8000
+rtp://224.168.47.65:8000
 #EXTINF:-1 tvg-id="gansuweishi" tvg-name="甘肃卫视" tvg-logo="https://logo.laobaitv.net/甘肃卫视" group-title="卫视频道",甘肃卫视
-udp://224.168.47.195:8000
+rtp://224.168.47.195:8000
 #EXTINF:-1 tvg-id="liaoningweishi" tvg-name="辽宁卫视" tvg-logo="https://logo.laobaitv.net/辽宁卫视" group-title="卫视频道",辽宁卫视
-udp://224.168.45.231:8000
+rtp://224.168.45.231:8000
 #EXTINF:-1 tvg-id="dongnanweishi" tvg-name="东南卫视" tvg-logo="https://logo.laobaitv.net/东南卫视" group-title="卫视频道",东南卫视
-udp://224.168.45.205:8000
+rtp://224.168.45.205:8000
 #EXTINF:-1 tvg-id="anhuiweishi" tvg-name="安徽卫视" tvg-logo="https://logo.laobaitv.net/安徽卫视" group-title="卫视频道",安徽卫视
-udp://224.168.45.100:8000
+rtp://224.168.45.100:8000
 #EXTINF:-1 tvg-id="hainanweishi" tvg-name="海南卫视" tvg-logo="https://logo.laobaitv.net/海南卫视" group-title="卫视频道",海南卫视
-udp://224.168.45.142:8000
+rtp://224.168.45.142:8000
 #EXTINF:-1 tvg-id="shaanxiweishi" tvg-name="陕西卫视" tvg-logo="https://logo.laobaitv.net/陕西卫视" group-title="卫视频道",陕西卫视
-udp://224.168.47.135:8000
+rtp://224.168.47.135:8000
 #EXTINF:-1 tvg-id="jiangxiweishi" tvg-name="江西卫视" tvg-logo="https://logo.laobaitv.net/江西卫视" group-title="卫视频道",江西卫视
-udp://224.168.45.104:8000
+rtp://224.168.45.104:8000
 #EXTINF:-1 tvg-id="sichuanweishi" tvg-name="四川卫视" tvg-logo="https://logo.laobaitv.net/四川卫视" group-title="卫视频道",四川卫视
-udp://224.168.45.202:8000
+rtp://224.168.45.202:8000
 #EXTINF:-1 tvg-id="shanxiweishi" tvg-name="山西卫视" tvg-logo="https://logo.laobaitv.net/山西卫视" group-title="卫视频道",山西卫视
-udp://224.168.47.228:8000
+rtp://224.168.47.228:8000
 #EXTINF:-1 tvg-id="qinghaiweishi" tvg-name="青海卫视" tvg-logo="https://logo.laobaitv.net/青海卫视" group-title="卫视频道",青海卫视
-udp://224.168.47.133:8000
+rtp://224.168.47.133:8000
 #EXTINF:-1 tvg-id="bingtuanweishi" tvg-name="兵团卫视" tvg-logo="https://logo.laobaitv.net/兵团卫视" group-title="卫视频道",兵团卫视
-udp://224.168.47.190:8000
+rtp://224.168.47.190:8000
 #EXTINF:-1 tvg-id="ningxiaweishi" tvg-name="宁夏卫视" tvg-logo="https://logo.laobaitv.net/宁夏卫视" group-title="卫视频道",宁夏卫视
-udp://224.168.47.241:8000
+rtp://224.168.47.241:8000
 #EXTINF:-1 tvg-id="xizangweishi" tvg-name="西藏卫视" tvg-logo="https://logo.laobaitv.net/西藏卫视" group-title="卫视频道",西藏卫视
-udp://224.168.47.242:8000
+rtp://224.168.47.242:8000
 ######卫视频道end######
 ######其他频道######
 #EXTINF:-1 tvg-id="cgtnyingyu" tvg-name="CGTN" tvg-logo="https://logo.laobaitv.net/CGTN" group-title="其他频道",CGTN
-udp://224.168.45.193:8000
+rtp://224.168.45.193:8000
 #EXTINF:-1 tvg-id="cgtnfayu" tvg-name="CGTN 法语" tvg-logo="https://logo.laobaitv.net/CGTN法语" group-title="其他频道",CGTN 法语
-udp://224.168.45.195:8000
+rtp://224.168.45.195:8000
 #EXTINF:-1 tvg-id="cgtnxiyu" tvg-name="CGTN 西语" tvg-logo="https://logo.laobaitv.net/CGTN西语" group-title="其他频道",CGTN 西语
-udp://224.168.45.196:8000
+rtp://224.168.45.196:8000
 #EXTINF:-1 tvg-id="cgtneyu" tvg-name="CGTN 俄语" tvg-logo="https://logo.laobaitv.net/CGTN俄语" group-title="其他频道",CGTN 俄语
-udp://224.168.45.198:8000
+rtp://224.168.45.198:8000
 #EXTINF:-1 tvg-id="cgtnjilu" tvg-name="CGTN 纪录" tvg-logo="https://logo.laobaitv.net/CGTN纪录" group-title="其他频道",CGTN 纪录
-udp://224.168.45.199:8000
+rtp://224.168.45.199:8000
 #EXTINF:-1 tvg-id="精彩影视" tvg-name="精彩影视" tvg-logo="https://logo.laobaitv.net/精彩影视" group-title="其他",精彩影视
-udp://224.168.47.69:8000
+rtp://224.168.47.69:8000
 #EXTINF:-1 tvg-id="咪咕体育1" tvg-name="咪咕体育1" tvg-logo="https://logo.laobaitv.net/咪咕体育1" group-title="体育",咪咕体育1
-udp://224.168.47.72:8000
+rtp://224.168.47.72:8000
 #EXTINF:-1 tvg-id="睛彩竞技" tvg-name="睛彩竞技" tvg-logo="https://logo.laobaitv.net/睛彩竞技" group-title="体育",睛彩竞技
-udp://224.168.47.73:8000
+rtp://224.168.47.73:8000
 #EXTINF:-1 tvg-id="睛彩篮球" tvg-name="睛彩篮球" tvg-logo="https://logo.laobaitv.net/睛彩篮球" group-title="体育",睛彩篮球
-udp://224.168.47.78:8000
+rtp://224.168.47.78:8000
 #EXTINF:-1 tvg-id="睛彩青少" tvg-name="睛彩青少" tvg-logo="https://logo.laobaitv.net/睛彩青少" group-title="体育",睛彩青少
-udp://224.168.47.81:8000
+rtp://224.168.47.81:8000
 #EXTINF:-1 tvg-id="睛彩广场舞" tvg-name="睛彩广场舞" tvg-logo="https://logo.laobaitv.net/睛彩广场舞" group-title="体育",睛彩广场舞
-udp://224.168.47.82:8000
+rtp://224.168.47.82:8000
 #EXTINF:-1 tvg-id="咪咕体育2" tvg-name="咪咕体育2" tvg-logo="https://logo.laobaitv.net/咪咕体育2" group-title="体育",咪咕体育2
-udp://224.168.47.75:8000
+rtp://224.168.47.75:8000
 #EXTINF:-1 tvg-id="咪咕体育3" tvg-name="咪咕体育3" tvg-logo="https://logo.laobaitv.net/咪咕体育3" group-title="体育",咪咕体育3
-udp://224.168.47.80:8000
+rtp://224.168.47.80:8000
 #EXTINF:-1 tvg-id="咪咕体育4" tvg-name="咪咕体育4" tvg-logo="https://logo.laobaitv.net/咪咕体育4" group-title="体育",咪咕体育4
-udp://224.168.47.201:8000
+rtp://224.168.47.201:8000
 #EXTINF:-1 tvg-id="咪咕体育5" tvg-name="咪咕体育5" tvg-logo="https://logo.laobaitv.net/咪咕体育5" group-title="体育",咪咕体育5
-udp://224.168.47.202:8000
+rtp://224.168.47.202:8000
 #EXTINF:-1 tvg-id="咪咕体育6" tvg-name="咪咕体育6" tvg-logo="https://logo.laobaitv.net/咪咕体育6" group-title="体育",咪咕体育6
-udp://224.168.47.203:8000
+rtp://224.168.47.203:8000
 #EXTINF:-1 tvg-id="咪咕体育7" tvg-name="咪咕体育7" tvg-logo="https://logo.laobaitv.net/咪咕体育7" group-title="体育",咪咕体育7
-udp://224.168.47.204:8000
+rtp://224.168.47.204:8000
 #EXTINF:-1 tvg-id="咪咕体育8" tvg-name="咪咕体育8" tvg-logo="https://logo.laobaitv.net/咪咕体育8" group-title="体育",咪咕体育8
-udp://224.168.47.205:8000
+rtp://224.168.47.205:8000
 #EXTINF:-1 tvg-id="咪咕体育9" tvg-name="咪咕体育9" tvg-logo="https://logo.laobaitv.net/咪咕体育9" group-title="体育",咪咕体育9
-udp://224.168.47.206:8000
+rtp://224.168.47.206:8000
 #EXTINF:-1 tvg-id="咪咕体育10" tvg-name="咪咕体育10" tvg-logo="https://logo.laobaitv.net/咪咕体育10" group-title="体育",咪咕体育10
-udp://224.168.47.207:8000
+rtp://224.168.47.207:8000
 #EXTINF:-1 tvg-id="咪咕体育11" tvg-name="咪咕体育11" tvg-logo="https://logo.laobaitv.net/咪咕体育11" group-title="体育",咪咕体育11
-udp://224.168.47.210:8000
+rtp://224.168.47.210:8000
 #EXTINF:-1 tvg-id="咪咕体育12" tvg-name="咪咕体育12" tvg-logo="https://logo.laobaitv.net/咪咕体育12" group-title="体育",咪咕体育12
-udp://224.168.47.213:8000
+rtp://224.168.47.213:8000
 #EXTINF:-1 tvg-id="咪咕体育13" tvg-name="咪咕体育13" tvg-logo="https://logo.laobaitv.net/咪咕体育13" group-title="体育",咪咕体育13
-udp://224.168.47.214:8000
+rtp://224.168.47.214:8000
 #EXTINF:-1 tvg-id="chcdongzuodianying" tvg-name="CHC 动作电影" tvg-logo="https://logo.laobaitv.net/CHC动作电影" group-title="其他频道",CHC 动作电影
-udp://224.168.47.224:8000
+rtp://224.168.47.224:8000
 #EXTINF:-1 tvg-id="chcgaoqingdianying" tvg-name="CHC 影迷电影" tvg-logo="https://logo.laobaitv.net/CHC影迷电影" group-title="其他频道",CHC 影迷电影
-udp://224.168.47.225:8000
+rtp://224.168.47.225:8000
 #EXTINF:-1 tvg-id="chcjiatingdianying" tvg-name="CHC 家庭电影" tvg-logo="https://logo.laobaitv.net/CHC家庭电影" group-title="其他频道",CHC 家庭电影
-udp://224.168.47.226:8000
+rtp://224.168.47.226:8000
 ######其他频道end######
 ######互联网直播频道######
 #EXTINF:-1 tvg-id="fenghuangzhongwen" tvg-name="凤凰中文台" tvg-logo="https://logo.laobaitv.net/凤凰中文台" group-title="港澳台",凤凰中文台
@@ -249,110 +249,110 @@ https://play.redbull.com/main/v1/rbtv/en_US/cn/personal_computer/http/rrn:conten
 https://cloudflare.tv/hls/live.m3u8
 ######互联网直播频道end######
 #EXTINF:-1 tvg-id="山东教育卫视" tvg-name="山东教育卫视" tvg-logo="https://logo.laobaitv.net/山东教育卫视" group-title="地方台",山东教育卫视
-udp://224.168.45.73:8000
+rtp://224.168.45.73:8000
 #EXTINF:-1 tvg-id="beijingjishikejiao" tvg-name="北京纪实科教" tvg-logo="https://logo.laobaitv.net/北京纪实科教" group-title="北京频道",北京纪实科教
-udp://224.168.45.192:8000
+rtp://224.168.45.192:8000
 #EXTINF:-1 tvg-id="kakushaoer" tvg-name="卡酷少儿" tvg-logo="https://logo.laobaitv.net/卡酷少儿" group-title="北京频道",卡酷少儿
-udp://224.168.47.240:8000
+rtp://224.168.47.240:8000
 #EXTINF:-1 tvg-id="jinyingjishi" tvg-name="金鹰纪实" tvg-logo="https://logo.laobaitv.net/金鹰纪实" group-title="其他频道",金鹰纪实
-udp://224.168.45.203:8000
+rtp://224.168.45.203:8000
 #EXTINF:-1 tvg-id="jinyingkatong" tvg-name="金鹰卡通" tvg-logo="https://logo.laobaitv.net/金鹰卡通" group-title="其他频道",金鹰卡通
-udp://224.168.47.59:8000
+rtp://224.168.47.59:8000
 #EXTINF:-1 tvg-id="kuailechuidiao" tvg-name="快乐垂钓" tvg-logo="https://logo.laobaitv.net/快乐垂钓" group-title="其他频道",快乐垂钓
-udp://224.168.47.38:8000
+rtp://224.168.47.38:8000
 #EXTINF:-1 tvg-id="cha" tvg-name="茶频道" tvg-logo="https://logo.laobaitv.net/茶频道" group-title="其他频道",茶频道
-udp://224.168.47.57:8000
+rtp://224.168.47.57:8000
 #EXTINF:-1 tvg-id="zhongguojiaoyu1tai" tvg-name="中国教育电视台一频道" tvg-logo="https://logo.laobaitv.net/中国教育电视台一频道" group-title="央视频道",中国教育电视台一频道
-udp://224.168.45.204:8000
+rtp://224.168.45.204:8000
 #EXTINF:-1 tvg-id="zhongguojiaoyu2tai" tvg-name="中国教育电视台二频道" tvg-logo="https://logo.laobaitv.net/中国教育电视台二频道" group-title="央视频道",中国教育电视台二频道
-udp://224.168.45.219:8000
+rtp://224.168.45.219:8000
 #EXTINF:-1 tvg-id="财富天下" tvg-name="财富天下" tvg-logo="https://logo.laobaitv.net/财富天下" group-title="地方台",财富天下
-udp://224.168.47.64:8000
+rtp://224.168.47.64:8000
 #EXTINF:-1 tvg-id="求索记录" tvg-name="求索记录" tvg-logo="https://logo.laobaitv.net/求索记录" group-title="地方台",求索记录
-udp://224.168.47.67:8000
+rtp://224.168.47.67:8000
 #EXTINF:-1 tvg-id="人物频道" tvg-name="人物频道" tvg-logo="https://logo.laobaitv.net/人物频道" group-title="地方台",人物频道
-udp://224.168.47.68:8000
+rtp://224.168.47.68:8000
 #EXTINF:-1 tvg-id="wushushijie" tvg-name="武术世界" tvg-logo="https://logo.laobaitv.net/武术世界" group-title="其他频道",武术世界
-udp://224.168.47.114:8000
+rtp://224.168.47.114:8000
 #EXTINF:-1 tvg-id="文物宝库" tvg-name="文物宝库" tvg-logo="https://logo.laobaitv.net/文物宝库" group-title="地方台",文物宝库
-udp://224.168.47.115:8000
+rtp://224.168.47.115:8000
 #EXTINF:-1 tvg-id="liyuan" tvg-name="梨园" tvg-logo="https://logo.laobaitv.net/梨园" group-title="其他频道",梨园
-udp://224.168.47.116:8000
+rtp://224.168.47.116:8000
 #EXTINF:-1 tvg-id="sihaidiaoyu" tvg-name="四海钓鱼" tvg-logo="https://logo.laobaitv.net/四海钓鱼" group-title="其他频道",四海钓鱼
-udp://224.168.47.127:8000
+rtp://224.168.47.127:8000
 #EXTINF:-1 tvg-id="新疆2" tvg-name="新疆-2" tvg-logo="https://logo.laobaitv.net/新疆2" group-title="本地台",新疆-2
-udp://224.168.47.102:8000
+rtp://224.168.47.102:8000
 #EXTINF:-1 tvg-id="新疆3" tvg-name="新疆-3" tvg-logo="https://logo.laobaitv.net/新疆3" group-title="本地台",新疆-3
-udp://224.168.47.103:8000
+rtp://224.168.47.103:8000
 #EXTINF:-1 tvg-id="新疆4" tvg-name="新疆-4" tvg-logo="https://logo.laobaitv.net/新疆4" group-title="本地台",新疆-4
-udp://224.168.47.104:8000
+rtp://224.168.47.104:8000
 #EXTINF:-1 tvg-id="新疆5" tvg-name="新疆-5" tvg-logo="https://logo.laobaitv.net/新疆5" group-title="本地台",新疆-5
-udp://224.168.47.105:8000
+rtp://224.168.47.105:8000
 #EXTINF:-1 tvg-id="新疆6" tvg-name="新疆-6" tvg-logo="https://logo.laobaitv.net/新疆6" group-title="本地台",新疆-6
-udp://224.168.47.106:8000
+rtp://224.168.47.106:8000
 #EXTINF:-1 tvg-id="新疆7" tvg-name="新疆-7" tvg-logo="https://logo.laobaitv.net/新疆7" group-title="本地台",新疆-7
-udp://224.168.47.110:8000
+rtp://224.168.47.110:8000
 #EXTINF:-1 tvg-id="新疆8" tvg-name="新疆-8" tvg-logo="https://logo.laobaitv.net/新疆8" group-title="本地台",新疆-8
-udp://224.168.47.112:8000
+rtp://224.168.47.112:8000
 #EXTINF:-1 tvg-id="阜康" tvg-name="阜康" tvg-logo="https://logo.laobaitv.net/阜康" group-title="本地台",阜康
-udp://224.168.45.88:8000
+rtp://224.168.45.88:8000
 #EXTINF:-1 tvg-id="地方1" tvg-name="地方1" tvg-logo="https://logo.laobaitv.net/地方1" group-title="本地台",地方1
-udp://224.168.45.103:8000
+rtp://224.168.45.103:8000
 #EXTINF:-1 tvg-id="地方3" tvg-name="地方3" tvg-logo="https://logo.laobaitv.net/地方3" group-title="本地台",地方3
-udp://224.168.45.109:8000
+rtp://224.168.45.109:8000
 #EXTINF:-1 tvg-id="影视1本地语" tvg-name="影视1 本地语" tvg-logo="https://logo.laobaitv.net/影视1本地语" group-title="本地台",影视1 本地语
-udp://224.168.45.118:8000
+rtp://224.168.45.118:8000
 #EXTINF:-1 tvg-id="影视2本地语" tvg-name="影视2 本地语" tvg-logo="https://logo.laobaitv.net/影视2本地语" group-title="本地台",影视2 本地语
-udp://224.168.45.119:8000
+rtp://224.168.45.119:8000
 #EXTINF:-1 tvg-id="影视3本地语" tvg-name="影视3 本地语" tvg-logo="https://logo.laobaitv.net/影视3本地语" group-title="本地台",影视3 本地语
-udp://224.168.45.120:8000
+rtp://224.168.45.120:8000
 #EXTINF:-1 tvg-id="影视4本地语" tvg-name="影视4 本地语" tvg-logo="https://logo.laobaitv.net/影视4本地语" group-title="本地台",影视4 本地语
-udp://224.168.45.121:8000
+rtp://224.168.45.121:8000
 #EXTINF:-1 tvg-id="吉木萨尔台" tvg-name="吉木萨尔台" tvg-logo="https://logo.laobaitv.net/吉木萨尔台" group-title="本地台",吉木萨尔台
-udp://224.168.45.122:8000
+rtp://224.168.45.122:8000
 #EXTINF:-1 tvg-id="察布查尔1" tvg-name="察布查尔-1" tvg-logo="https://logo.laobaitv.net/察布查尔1" group-title="本地台",察布查尔-1
-udp://224.168.45.123:8000
+rtp://224.168.45.123:8000
 #EXTINF:-1 tvg-id="KSTV1" tvg-name="KSTV-1" tvg-logo="https://logo.laobaitv.net/KSTV1" group-title="本地台",KSTV-1
-udp://224.168.45.124:8000
+rtp://224.168.45.124:8000
 #EXTINF:-1 tvg-id="KSTV2" tvg-name="KSTV-2" tvg-logo="https://logo.laobaitv.net/KSTV2" group-title="本地台",KSTV-2
-udp://224.168.45.230:8000
+rtp://224.168.45.230:8000
 #EXTINF:-1 tvg-id="KSTV3" tvg-name="KSTV-3" tvg-logo="https://logo.laobaitv.net/KSTV3" group-title="本地台",KSTV-3
-udp://224.168.45.255:8000
+rtp://224.168.45.255:8000
 #EXTINF:-1 tvg-id="AKSTV1" tvg-name="AKSTV-1" tvg-logo="https://logo.laobaitv.net/AKSTV1" group-title="本地台",AKSTV-1
-udp://224.168.45.135:8000
+rtp://224.168.45.135:8000
 #EXTINF:-1 tvg-id="AKSTV2" tvg-name="AKSTV-2" tvg-logo="https://logo.laobaitv.net/AKSTV2" group-title="本地台",AKSTV-2
-udp://224.168.45.139:8000
+rtp://224.168.45.139:8000
 #EXTINF:-1 tvg-id="乌什TV1" tvg-name="乌什TV-1" tvg-logo="https://logo.laobaitv.net/乌什TV1" group-title="本地台",乌什TV-1
-udp://224.168.45.138:8000
+rtp://224.168.45.138:8000
 #EXTINF:-1 tvg-id="乌什TV2" tvg-name="乌什TV-2" tvg-logo="https://logo.laobaitv.net/乌什TV2" group-title="本地台",乌什TV-2
-udp://224.168.45.140:8000
+rtp://224.168.45.140:8000
 #EXTINF:-1 tvg-id="塔城" tvg-name="塔城" tvg-logo="https://logo.laobaitv.net/塔城" group-title="本地台",塔城
-udp://224.168.45.144:8000
+rtp://224.168.45.144:8000
 #EXTINF:-1 tvg-id="新疆霍城1" tvg-name="新疆 霍城-1" tvg-logo="https://logo.laobaitv.net/新疆霍城1" group-title="本地台",新疆 霍城-1
-udp://224.168.45.145:8000
+rtp://224.168.45.145:8000
 #EXTINF:-1 tvg-id="新疆霍城2" tvg-name="新疆 霍城-2" tvg-logo="https://logo.laobaitv.net/新疆霍城2" group-title="本地台",新疆 霍城-2
-udp://224.168.45.146:8000
+rtp://224.168.45.146:8000
 #EXTINF:-1 tvg-id="新疆BTTV1" tvg-name="新疆 BTTV-1" tvg-logo="https://logo.laobaitv.net/新疆BTTV1" group-title="本地台",新疆 BTTV-1
-udp://224.168.45.152:8000
+rtp://224.168.45.152:8000
 #EXTINF:-1 tvg-id="新疆呼图壁1" tvg-name="新疆 呼图壁-1" tvg-logo="https://logo.laobaitv.net/新疆呼图壁1" group-title="本地台",新疆 呼图壁-1
-udp://224.168.45.155:8000
+rtp://224.168.45.155:8000
 #EXTINF:-1 tvg-id="新疆BLTV" tvg-name="新疆 BLTV" tvg-logo="https://logo.laobaitv.net/新疆BLTV" group-title="本地台",新疆 BLTV
-udp://224.168.45.159:8000
+rtp://224.168.45.159:8000
 #EXTINF:-1 tvg-id="新疆布尔津" tvg-name="新疆 布尔津" tvg-logo="https://logo.laobaitv.net/新疆布尔津" group-title="本地台",新疆 布尔津
-udp://224.168.47.23:8000
+rtp://224.168.47.23:8000
 #EXTINF:-1 tvg-id="影视1" tvg-name="影视1" tvg-logo="https://logo.laobaitv.net/影视1" group-title="本地台",影视1
-udp://224.168.45.200:8000
+rtp://224.168.45.200:8000
 #EXTINF:-1 tvg-id="霍尔果斯" tvg-name="霍尔果斯" tvg-logo="https://logo.laobaitv.net/霍尔果斯" group-title="本地台",霍尔果斯
-udp://224.168.47.11:8000
+rtp://224.168.47.11:8000
 #EXTINF:-1 tvg-id="MNSTV1" tvg-name="MNSTV-1" tvg-logo="https://logo.laobaitv.net/MNSTV1" group-title="本地台",MNSTV-1
-udp://224.168.47.12:8000
+rtp://224.168.47.12:8000
 #EXTINF:-1 tvg-id="昌吉综合" tvg-name="昌吉综合" tvg-logo="https://logo.laobaitv.net/昌吉综合" group-title="本地台",昌吉综合
-udp://224.168.47.16:8000
+rtp://224.168.47.16:8000
 #EXTINF:-1 tvg-id="SCTV1" tvg-name="SCTV-1" tvg-logo="https://logo.laobaitv.net/SCTV1" group-title="本地台",SCTV-1
-udp://224.168.47.26:8000
+rtp://224.168.47.26:8000
 #EXTINF:-1 tvg-id="SCTV2" tvg-name="SCTV-2" tvg-logo="https://logo.laobaitv.net/SCTV2" group-title="本地台",SCTV-2
-udp://224.168.47.27:8000
+rtp://224.168.47.27:8000
 #EXTINF:-1 tvg-id="FYTV1" tvg-name="FYTV-1" tvg-logo="https://logo.laobaitv.net/FYTV1" group-title="本地台",FYTV-1
-udp://224.168.47.32:8000
+rtp://224.168.47.32:8000
 #EXTINF:-1 tvg-id="FYTV2" tvg-name="FYTV-2" tvg-logo="https://logo.laobaitv.net/FYTV2" group-title="本地台",FYTV-2
-udp://224.168.47.33:8000
+rtp://224.168.47.33:8000
