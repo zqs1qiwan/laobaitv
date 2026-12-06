@@ -3,6 +3,14 @@
 ## 使用教程 https://iptv.laobaitv.net/ 公益项目，开源免费，请勿轻信各类广告
 ## 有新的地区需求请提交issues，我需要一些本地测试环境配合
 
+## 地区播放列表
+
+- `main.m3u` 提供组播转单播列表。
+- `main-multicast.m3u` 提供 IPTV 频道组播直连。订阅地址使用 `https://iptv.laobaitv.net/?mc=1`，可附加 `isp`、`region`、`city` 指定地区。
+- 两种列表的「互联网直播频道」区块都由 `stream/stream` 同步。
+
+新增地区时，可运行 `python3 scripts/sync_playlists.py --create-multicast`，从现有地区列表生成缺少的仅组播文件。脚本只为包含可用组播地址的列表生成文件，保留已有手工整理的仅组播 IPTV 频道。
+
 
 ## Udpxy默认设置
 - **IP地址：** `192.168.2.1`
