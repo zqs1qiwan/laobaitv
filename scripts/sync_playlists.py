@@ -1,4 +1,4 @@
-"""Sync the shared internet block and create missing regional multicast lists."""
+"""Sync shared internet channels and derive regional multicast playlists from main.m3u."""
 
 import argparse
 import ipaddress
@@ -8,7 +8,6 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 CARRIERS = ('chinatelecom', 'chinaunicom', 'chinamobile')
-PLAYLISTS = ('main.m3u', 'main-multicast.m3u')
 START = '######互联网直播频道######'
 END = '######互联网直播频道end######'
 GATEWAY_URL = re.compile(
@@ -53,12 +52,15 @@ def create_multicast(text):
         if start <= i <= end:
             continue
         address = line.rstrip('\r\n')
-        gateway = GATEWAY_URL.fullmatch(address)
+        url = address.lstrip('#')
+        comment = address[:len(address) - len(url)]
+        gateway = GATEWAY_URL.fullmatch(url)
         if valid_multicast(gateway):
             # Parameters such as FCC are for the gateway. A direct stream uses the group and port.
             newline = line[len(address):]
-            lines[i] = f'{gateway["protocol"]}://{gateway["group"]}:{gateway["port"]}{newline}'
-            has_multicast = True
+            lines[i] = f'{comment}{gateway["protocol"]}://{gateway["group"]}:{gateway["port"]}{newline}'
+            if not comment:
+                has_multicast = True
         elif valid_multicast(NATIVE_URL.fullmatch(address)):
             has_multicast = True
         elif address.startswith('EXTINF:'):
@@ -66,14 +68,13 @@ def create_multicast(text):
     return ''.join(lines) if has_multicast else None
 
 
-def regional_playlists(root, carriers):
+def regional_playlists(root, carriers, filename):
     for carrier in carriers:
-        for filename in PLAYLISTS:
-            yield from (root / carrier).glob(f'*/{filename}')
-            yield from (root / carrier).glob(f'*/*/{filename}')
+        yield from (root / carrier).glob(f'*/{filename}')
+        yield from (root / carrier).glob(f'*/*/{filename}')
 
 
-def sync(root, create_missing=False):
+def sync(root):
     stream = (root / 'stream/stream').read_bytes().decode('utf-8').rstrip('\r\n') + '\n'
     stream_lines = stream.splitlines()
     if not any(line.startswith('#EXTINF:') for line in stream_lines) or any(
@@ -81,23 +82,34 @@ def sync(root, create_missing=False):
     ):
         raise ValueError('stream/stream must contain channel entries without a playlist header or markers')
 
+    for target in regional_playlists(root, CARRIERS, 'main-multicast.m3u'):
+        if not target.with_name('main.m3u').is_file():
+            raise ValueError(f'{target.relative_to(root)}: missing main.m3u source')
+
     updates = {}
-    for path in sorted(regional_playlists(root, (*CARRIERS, 'test', 'allinone'))):
+    for path in sorted(regional_playlists(root, (*CARRIERS, 'test', 'allinone'), 'main.m3u')):
         try:
             original = path.read_bytes().decode('utf-8')
             updated = sync_stream(original, stream)
             if updated != original:
                 updates[path] = updated
 
-            if not create_missing or path.name != 'main.m3u' or path.relative_to(root).parts[0] not in CARRIERS:
-                continue
-            target = path.with_name('main-multicast.m3u')
-            if not target.exists():
+            if path.relative_to(root).parts[0] in CARRIERS:
+                target = path.with_name('main-multicast.m3u')
                 multicast = create_multicast(updated)
-                if multicast is not None:
+                current = target.read_bytes() if target.exists() else None
+                if multicast is None and current is not None:
+                    raise ValueError('remove the generated list explicitly when retiring the last multicast channel')
+                if multicast is not None and multicast.encode('utf-8') != current:
                     updates[target] = multicast
         except ValueError as error:
             raise ValueError(f'{path.relative_to(root)}: {error}') from error
+
+    for path in sorted(regional_playlists(root, ('test', 'allinone'), 'main-multicast.m3u')):
+        original = path.read_bytes().decode('utf-8')
+        updated = sync_stream(original, stream)
+        if updated != original:
+            updates[path] = updated
 
     # Validate all inputs before writing any file. The workflow commits the updates together.
     for path, text in updates.items():
@@ -107,9 +119,8 @@ def sync(root, create_missing=False):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--create-multicast', action='store_true', help='create missing lists from regional sources')
-    args = parser.parse_args()
+    parser.parse_args()
     try:
-        sync(ROOT, create_missing=args.create_multicast)
+        sync(ROOT)
     except (OSError, ValueError) as error:
         parser.exit(1, f'{error}\n')

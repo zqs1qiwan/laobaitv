@@ -1,9 +1,15 @@
-name: Sync shared internet channels to IPTV playlists
+name: Generate IPTV playlists
 
 on:
   push:
+    branches: [main]
     paths:
       - 'stream/**'
+      - 'chinamobile/**/main.m3u'
+      - 'chinatelecom/**/main.m3u'
+      - 'chinaunicom/**/main.m3u'
+      - 'scripts/sync_playlists.py'
+      - '.github/workflows/sync_main_stream.yml'
   schedule:
     - cron: '0 */3 * * *'  # 每 3 小时在整点运行（UTC 时间）
   workflow_dispatch:
@@ -24,7 +30,7 @@ jobs:
     - name: Checkout repository
       uses: actions/checkout@v4
 
-    - name: Update the internet section in both playlist types
+    - name: Sync internet channels and generate multicast lists
       run: python3 scripts/sync_playlists.py
 
     - name: Commit and push changes if any
@@ -35,7 +41,7 @@ jobs:
         # 检查是否有变更
         if [ -n "$(git status --porcelain)" ]; then
           git add .
-          git commit -m "Sync shared internet channels to IPTV playlists"
+          git commit -m "Regenerate IPTV playlists"
           git push
         else
           echo "No changes to commit"

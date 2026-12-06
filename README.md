@@ -5,11 +5,11 @@
 
 ## 地区播放列表
 
-- `main.m3u` 提供组播转单播列表。
-- `main-multicast.m3u` 提供 IPTV 频道组播直连。订阅地址使用 `https://iptv.laobaitv.net/?mc=1`，可附加 `isp`、`region`、`city` 指定地区。
+- 在各运营商的省份或城市目录中维护 `main.m3u`。它提供组播转单播列表，保留 UDPXY 网关和 FCC 等参数。
+- `main-multicast.m3u` 由 `main.m3u` 自动生成。它保留组播组地址、端口及 `rtp` 或 `udp` 协议，订阅地址使用 `https://iptv.laobaitv.net/?mc=1`，可附加 `isp`、`region`、`city` 指定地区。
 - 两种列表的「互联网直播频道」区块都由 `stream/stream` 同步。
 
-新增地区时，可运行 `python3 scripts/sync_playlists.py --create-multicast`，从现有地区列表生成缺少的仅组播文件。脚本只为包含可用组播地址的列表生成文件，保留已有手工整理的仅组播 IPTV 频道。
+地区的 `main.m3u` 或 `stream/stream` 推送到 `main` 分支后，GitHub Actions 会更新列表并提交生成结果。可在本地运行 `python3 scripts/sync_playlists.py` 预览结果。下线某地区的最后一条组播频道时，在同一提交中移除对应的 `main-multicast.m3u`。
 
 
 ## Udpxy默认设置
