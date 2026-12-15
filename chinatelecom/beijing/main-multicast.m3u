@@ -211,12 +211,22 @@ https://cdn.qd.je/163189/gdty
 #EXTINF:-1 tvg-id="wuxingtiyu" tvg-name="五星体育" tvg-logo="https://logo.laobaitv.net/五星体育" http-user-agent="VLC" group-title="体育",五星体育
 https://cdn.qd.je/163189/wxty
 
-#EXTINF:-1 tvg-id="redbulltv" tvg-name="World of Redbull" tvg-logo="https://logo.laobaitv.net/redbulltv" group-title="体育",World of Redbull
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
-#EXTINF:-1 tvg-id="redbullwinter" tvg-name="Redbull TV Winter" tvg-logo="https://logo.laobaitv.net/redbulltv" group-title="体育",Redbull Winter
-https://play.redbull.com/main/v1/rbtv/en_US/cn/personal_computer/http/rrn:content:video-channels:f4aa4fe4-5ce6-4b1c-a60b-abc6f21f16d0.m3u8?device_group=group_5
-#EXTINF:-1 tvg-id="redbullactionreel" tvg-name="Redbull TV Action Reel" tvg-logo="https://logo.laobaitv.net/redbulltv" group-title="体育",Redbull Action Reel
+#EXTINF:-1 tvg-id="redbulltv" tvg-name="红牛 World of Redbull" tvg-logo="https://logo.laobaitv.net/redbulltv" group-title="体育",World of Red Bull
+https://play.redbull.com/main/v1/rbtv/en_US/cn/personal_computer/http/rrn:content:video-channels:e0e6dee0-8c39-4de1-9488-72828468efe0.m3u8?device_group=group_5
+#EXTINF:-1 tvg-id="redbullwinter" tvg-name="红牛 Winter" tvg-logo="https://logo.laobaitv.net/redbulltv" group-title="体育",Red Bull Winter
 https://play.redbull.com/main/v1/rbtv/en_US/cn/personal_computer/http/rrn:content:video-channels:69a66f02-21fd-42a1-be5b-6965541cfe6a.m3u8?device_group=group_5
+#EXTINF:-1 tvg-id="redbullskate" tvg-name="红牛 Skateboarding" tvg-logo="https://logo.laobaitv.net/redbulltv" group-title="体育",Red Bull Skateboarding
+https://play.redbull.com/main/v1/rbtv/en_US/cn/personal_computer/http/rrn:content:video-channels:f4aa4fe4-5ce6-4b1c-a60b-abc6f21f16d0.m3u8?device_group=group_5
+#EXTINF:-1 tvg-id="redbullsurf" tvg-name="红牛 Surfing" tvg-logo="https://logo.laobaitv.net/redbulltv" group-title="体育",Red Bull Surfing
+https://play.redbull.com/main/v1/rbtv/en_US/cn/personal_computer/http/rrn:content:video-channels:5021f46c-6f34-4f51-ba1f-967f2885ac97.m3u8?device_group=group_5
+#EXTINF:-1 tvg-id="redbullbike" tvg-name="红牛 Bike" tvg-logo="https://logo.laobaitv.net/redbulltv" group-title="体育",Red Bull Bike
+https://play.redbull.com/main/v1/rbtv/en_US/cn/personal_computer/http/rrn:content:video-channels:870bcfa8-62b1-4e84-9c85-39f083df368a.m3u8?device_group=group_5
+#EXTINF:-1 tvg-id="redbullmotorsports" tvg-name="红牛 Motorsports" tvg-logo="https://logo.laobaitv.net/redbulltv" group-title="体育",Red Bull Motorsports
+https://play.redbull.com/main/v1/rbtv/en_US/cn/personal_computer/http/rrn:content:video-channels:2f6afaec-7ade-4fb8-961a-a51aa8279a99.m3u8?device_group=group_5
+#EXTINF:-1 tvg-id="redbullpadel" tvg-name="红牛 Padel" tvg-logo="https://logo.laobaitv.net/redbulltv" group-title="体育",Red Bull Padel
+https://play.redbull.com/main/v1/rbtv/en_US/cn/personal_computer/http/rrn:content:video-channels:ee30c528-32b1-4604-8976-e3bcee4ae7f0.m3u8?device_group=group_5
+#EXTINF:-1 tvg-id="redbulladventure" tvg-name="红牛 Adventure" tvg-logo="https://logo.laobaitv.net/redbulltv" group-title="体育",Red Bull Adventure
+https://play.redbull.com/main/v1/rbtv/en_US/cn/personal_computer/http/rrn:content:video-channels:fd4ed3c9-1800-477b-9909-53255da06632.m3u8?device_group=group_5
 
 ##EXTINF:-1 tvg-id="diyicaijing" tvg-name="第一财经" tvg-logo="https://logo.laobaitv.net/第一财经" http-user-agent="VLC" group-title="财经",第一财经
 #https://live.laobaitv.net/smg/dycj|User-Agent=VLC
