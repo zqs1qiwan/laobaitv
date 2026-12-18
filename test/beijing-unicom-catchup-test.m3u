@@ -100,15 +100,15 @@ http://192.168.2.1:4022/rtp/239.3.1.123:8164
 http://192.168.2.1:4022/rtp/239.3.1.240:8172
 #EXTINF:-1 tvg-id="guangxiweishi" tvg-name="广西卫视" tvg-logo="https://logo.laobaitv.net/广西卫视" group-title="卫视频道",广西卫视
 http://192.168.2.1:4022/rtp/239.3.1.39:8300
-#EXTINF:-1 tvg-id="hainanweishi" tvg-name="海南卫视" tvg-logo="https://logo.laobaitv.net/海南卫视" group-title="卫视频道",海南卫视
+#EXTINF:-1 tvg-id="hainanweishi" tvg-name="海南卫视" tvg-logo="https://logo.laobaitv.net/海南卫视" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221225842/10000100000000060000000000025071_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="卫视频道",海南卫视
 http://192.168.2.1:4022/rtp/239.3.1.205:8228
-#EXTINF:-1 tvg-id="xiamenweishi" tvg-name="厦门卫视" tvg-logo="https://logo.laobaitv.net/厦门卫视" group-title="卫视频道",厦门卫视
+#EXTINF:-1 tvg-id="xiamenweishi" tvg-name="厦门卫视" tvg-logo="https://logo.laobaitv.net/厦门卫视" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221225990/10000100000000060000000000176937_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="卫视频道",厦门卫视
 http://192.168.2.1:4022/rtp/239.3.1.143:4120
 #EXTINF:-1 tvg-id="yunnanweishi" tvg-name="云南卫视" tvg-logo="https://logo.laobaitv.net/云南卫视" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221225827/10000100000000060000000000025051_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="卫视频道",云南卫视
 http://192.168.2.1:4022/rtp/239.3.1.26:8108
 #EXTINF:-1 tvg-id="xizangweishi" tvg-name="西藏卫视" tvg-logo="https://logo.laobaitv.net/西藏卫视" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226192/400975121.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="卫视频道",西藏卫视
 http://192.168.2.1:4022/rtp/239.3.1.166:8188
-#EXTINF:-1 tvg-id="henanweishi" tvg-name="河南卫视" tvg-logo="https://logo.laobaitv.net/河南卫视" group-title="卫视频道",河南卫视
+#EXTINF:-1 tvg-id="henanweishi" tvg-name="河南卫视" tvg-logo="https://logo.laobaitv.net/河南卫视" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226156/10000100000000060000000001276309_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="卫视频道",河南卫视
 http://192.168.2.1:4022/rtp/239.3.1.50:8184
 #EXTINF:-1 tvg-id="shaanxiweishi" tvg-name="陕西卫视" tvg-logo="https://logo.laobaitv.net/陕西卫视" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226223/422332704.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="卫视频道",陕西卫视
 http://192.168.2.1:4022/rtp/239.3.1.203:8220
@@ -232,13 +232,13 @@ https://play.redbull.com/main/v1/rbtv/en_US/cn/personal_computer/http/rrn:conten
 #EXTINF:-1 tvg-id="CloudflareTV" tvg-name="CloudflareTV" tvg-logo="https://logo.laobaitv.net/CloudflareTV" group-title="老白TV赞助：免费！请勿相信各类广告",Cloudflare TV
 https://cloudflare.tv/hls/live.m3u8
 ######互联网直播频道end######
-#EXTINF:-1 tvg-id="beijingtaoyule" tvg-name="北京淘娱乐" tvg-logo="https://logo.laobaitv.net/北京淘娱乐" group-title="北京频道",北京淘娱乐
+#EXTINF:-1 tvg-id="beijingtaoyule" tvg-name="北京淘娱乐" tvg-logo="https://logo.laobaitv.net/北京淘娱乐" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226073/10000100000000060000000000405013_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="北京频道",北京淘娱乐
 http://192.168.2.1:4022/rtp/239.3.1.100:8001
-#EXTINF:-1 tvg-id="beijingtaojuchang" tvg-name="北京淘剧场" tvg-logo="https://logo.laobaitv.net/北京淘剧场" group-title="北京频道",北京淘剧场
+#EXTINF:-1 tvg-id="beijingtaojuchang" tvg-name="北京淘剧场" tvg-logo="https://logo.laobaitv.net/北京淘剧场" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226005/10000100000000060000000000285122_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="北京频道",北京淘剧场
 http://192.168.2.1:4022/rtp/239.3.1.95:8001
-#EXTINF:-1 tvg-id="beijingtaodianying" tvg-name="北京淘电影" tvg-logo="https://logo.laobaitv.net/北京淘电影" group-title="北京频道",北京淘电影
+#EXTINF:-1 tvg-id="beijingtaodianying" tvg-name="北京淘电影" tvg-logo="https://logo.laobaitv.net/北京淘电影" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221225965/10000100000000060000000000157832_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="北京频道",北京淘电影
 http://192.168.2.1:4022/rtp/239.3.1.250:8001
-#EXTINF:-1 tvg-id="北京淘BABY" tvg-name="北京淘BABY" tvg-logo="https://logo.laobaitv.net/北京淘BABY" group-title="北京频道",北京淘BABY
+#EXTINF:-1 tvg-id="北京淘BABY" tvg-name="北京淘BABY" tvg-logo="https://logo.laobaitv.net/北京淘BABY" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226053/10000100000000060000000000362332_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="北京频道",北京淘BABY
 http://192.168.2.1:4022/rtp/239.3.1.238:8001
 #EXTINF:-1 tvg-id="cctv4ouzhou" tvg-name="CCTV-4 欧洲" tvg-logo="https://logo.laobaitv.net/CCTV4欧洲" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226138/10000100000000060000000001154838_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="央视频道",CCTV-4 中文国际 欧洲
 http://192.168.2.1:4022/rtp/239.3.1.213:4220
@@ -256,29 +256,29 @@ http://192.168.2.1:4022/rtp/239.3.1.218:4220
 http://192.168.2.1:4022/rtp/239.3.1.219:4220
 #EXTINF:-1 tvg-id="cgtneyu" tvg-name="CGTN 俄语" tvg-logo="https://logo.laobaitv.net/CGTN俄语" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226144/10000100000000060000000001154854_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="央视频道",CGTN 俄语
 http://192.168.2.1:4022/rtp/239.3.1.220:4220
-#EXTINF:-1 tvg-id="IPTV经典电影" tvg-name="IPTV经典电影" tvg-logo="https://logo.laobaitv.net/IPTV经典电影" group-title="其他频道",IPTV经典电影
+#EXTINF:-1 tvg-id="IPTV经典电影" tvg-name="IPTV经典电影" tvg-logo="https://logo.laobaitv.net/IPTV经典电影" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221225857/10000100000000060000000000025082_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",IPTV经典电影
 http://192.168.2.1:4022/rtp/239.3.1.195:9024
-#EXTINF:-1 tvg-id="iptvshaoerdonghua" tvg-name="IPTV少儿动画" tvg-logo="https://logo.laobaitv.net/IPTV少儿动画" group-title="其他频道",IPTV少儿动画
+#EXTINF:-1 tvg-id="iptvshaoerdonghua" tvg-name="IPTV少儿动画" tvg-logo="https://logo.laobaitv.net/IPTV少儿动画" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221225859/10000100000000060000000000025083_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",IPTV少儿动画
 http://192.168.2.1:4022/rtp/239.3.1.199:9000
-#EXTINF:-1 tvg-id="iptvmeilishishang" tvg-name="IPTV魅力时尚" tvg-logo="https://logo.laobaitv.net/IPTV魅力时尚" group-title="其他频道",IPTV魅力时尚
+#EXTINF:-1 tvg-id="iptvmeilishishang" tvg-name="IPTV魅力时尚" tvg-logo="https://logo.laobaitv.net/IPTV魅力时尚" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221225850/10000100000000060000000000025079_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",IPTV魅力时尚
 http://192.168.2.1:4022/rtp/239.3.1.196:9012
-#EXTINF:-1 tvg-id="iptvrebojuchang" tvg-name="IPTV热播剧场" tvg-logo="https://logo.laobaitv.net/IPTV热播剧场" group-title="其他频道",IPTV热播剧场
+#EXTINF:-1 tvg-id="iptvrebojuchang" tvg-name="IPTV热播剧场" tvg-logo="https://logo.laobaitv.net/IPTV热播剧场" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221225855/10000100000000060000000000025078_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",IPTV热播剧场
 http://192.168.2.1:4022/rtp/239.3.1.194:9020
 #EXTINF:-1 tvg-id="jinyingkatong" tvg-name="金鹰卡通" tvg-logo="https://logo.laobaitv.net/金鹰卡通" group-title="其他频道",金鹰卡通
 http://192.168.2.1:4022/rtp/239.3.1.51:9252
 #EXTINF:-1 tvg-id="jiajiakatong" tvg-name="嘉佳卡通" tvg-logo="https://logo.laobaitv.net/嘉佳卡通" group-title="其他频道",嘉佳卡通
 http://192.168.2.1:4022/rtp/239.3.1.147:9268
-#EXTINF:-1 tvg-id="城市剧场" tvg-name="城市剧场" tvg-logo="https://logo.laobaitv.net/城市剧场" group-title="其他频道",城市剧场
+#EXTINF:-1 tvg-id="城市剧场" tvg-name="城市剧场" tvg-logo="https://logo.laobaitv.net/城市剧场" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226037/10000100000000060000000000285839_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",城市剧场
 http://192.168.2.1:4022/rtp/239.3.1.67:4120
-#EXTINF:-1 tvg-id="军旅剧场" tvg-name="军旅剧场" tvg-logo="https://logo.laobaitv.net/军旅剧场" group-title="其他频道",军旅剧场
+#EXTINF:-1 tvg-id="军旅剧场" tvg-name="军旅剧场" tvg-logo="https://logo.laobaitv.net/军旅剧场" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226007/10000100000000060000000000285639_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",军旅剧场
 http://192.168.2.1:4022/rtp/239.3.1.68:4120
-#EXTINF:-1 tvg-id="guzhuangjuchang" tvg-name="古装剧场" tvg-logo="https://logo.laobaitv.net/古装剧场" group-title="其他频道",古装剧场
+#EXTINF:-1 tvg-id="guzhuangjuchang" tvg-name="古装剧场" tvg-logo="https://logo.laobaitv.net/古装剧场" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226012/10000100000000060000000000285640_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",古装剧场
 http://192.168.2.1:4022/rtp/239.3.1.69:4120
-#EXTINF:-1 tvg-id="武侠剧场" tvg-name="武侠剧场" tvg-logo="https://logo.laobaitv.net/武侠剧场" group-title="其他频道",武侠剧场
+#EXTINF:-1 tvg-id="武侠剧场" tvg-name="武侠剧场" tvg-logo="https://logo.laobaitv.net/武侠剧场" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226041/10000100000000060000000000286228_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",武侠剧场
 http://192.168.2.1:4022/rtp/239.3.1.90:4120
-#EXTINF:-1 tvg-id="喜剧影院" tvg-name="喜剧影院" tvg-logo="https://logo.laobaitv.net/喜剧影院" group-title="其他频道",喜剧影院
+#EXTINF:-1 tvg-id="喜剧影院" tvg-name="喜剧影院" tvg-logo="https://logo.laobaitv.net/喜剧影院" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226044/10000100000000060000000000286227_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",喜剧影院
 http://192.168.2.1:4022/rtp/239.3.1.91:4120
-#EXTINF:-1 tvg-id="dongzuoyingyuan" tvg-name="动作影院" tvg-logo="https://logo.laobaitv.net/动作影院" group-title="其他频道",动作影院
+#EXTINF:-1 tvg-id="dongzuoyingyuan" tvg-name="动作影院" tvg-logo="https://logo.laobaitv.net/动作影院" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226039/10000100000000060000000000286226_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",动作影院
 http://192.168.2.1:4022/rtp/239.3.1.92:4120
 #EXTINF:-1 tvg-id="chongwenjingdian" tvg-name="重温经典" tvg-logo="https://logo.laobaitv.net/重温经典" group-title="其他频道",重温经典
 http://192.168.2.1:4022/rtp/239.3.1.25:8001
@@ -294,7 +294,7 @@ http://192.168.2.1:4022/rtp/239.3.1.109:8001
 http://192.168.2.1:4022/rtp/239.3.1.188:8001
 #EXTINF:-1 tvg-id="zhongguotianqi" tvg-name="中国天气" tvg-logo="https://logo.laobaitv.net/中国天气" group-title="其他频道",中国天气
 http://192.168.2.1:4022/rtp/239.3.1.108:8001
-#EXTINF:-1 tvg-id="音乐现场" tvg-name="音乐现场" tvg-logo="https://logo.laobaitv.net/音乐现场" group-title="其他频道",音乐现场
+#EXTINF:-1 tvg-id="音乐现场" tvg-name="音乐现场" tvg-logo="https://logo.laobaitv.net/音乐现场" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226014/10000100000000060000000000285642_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",音乐现场
 http://192.168.2.1:4022/rtp/239.3.1.70:4120
 #EXTINF:-1 tvg-id="财富天下" tvg-name="财富天下" tvg-logo="https://logo.laobaitv.net/财富天下" group-title="北京频道",财富天下
 http://192.168.2.1:4022/rtp/239.3.1.53:9136
@@ -312,67 +312,67 @@ http://192.168.2.1:4022/rtp/239.3.1.59:8001
 http://192.168.2.1:4022/rtp/239.3.1.23:8001
 #EXTINF:-1 tvg-id="延庆电视台" tvg-name="延庆电视台" tvg-logo="" group-title="地方频道",延庆电视台
 http://192.168.2.1:4022/rtp/239.3.1.187:8001
-#EXTINF:-1 tvg-id="睛彩竞技" tvg-name="睛彩竞技" tvg-logo="https://logo.laobaitv.net/睛彩竞技" group-title="睛彩",睛彩竞技
+#EXTINF:-1 tvg-id="睛彩竞技" tvg-name="睛彩竞技" tvg-logo="https://logo.laobaitv.net/睛彩竞技" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226160/10000100000000060000000001464323_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="睛彩",睛彩竞技
 http://192.168.2.1:4022/rtp/239.3.1.125:8001
-#EXTINF:-1 tvg-id="睛彩篮球" tvg-name="睛彩篮球" tvg-logo="https://logo.laobaitv.net/睛彩篮球" group-title="睛彩",睛彩篮球
+#EXTINF:-1 tvg-id="睛彩篮球" tvg-name="睛彩篮球" tvg-logo="https://logo.laobaitv.net/睛彩篮球" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226162/10000100000000060000000001464344_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="睛彩",睛彩篮球
 http://192.168.2.1:4022/rtp/239.3.1.126:8001
 #EXTINF:-1 tvg-id="睛彩青少" tvg-name="睛彩青少" tvg-logo="https://logo.laobaitv.net/睛彩青少" group-title="睛彩",睛彩青少
 http://192.168.2.1:4022/rtp/239.3.1.127:8001
-#EXTINF:-1 tvg-id="睛彩广场舞" tvg-name="睛彩广场舞" tvg-logo="https://logo.laobaitv.net/睛彩广场舞" group-title="睛彩",睛彩广场舞
+#EXTINF:-1 tvg-id="睛彩广场舞" tvg-name="睛彩广场舞" tvg-logo="https://logo.laobaitv.net/睛彩广场舞" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226164/10000100000000060000000001464351_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="睛彩",睛彩广场舞
 http://192.168.2.1:4022/rtp/239.3.1.128:8001
-#EXTINF:-1 tvg-id="萌宠TV" tvg-name="萌宠TV" tvg-logo="https://logo.laobaitv.net/萌宠TV" group-title="其他频道",萌宠TV
+#EXTINF:-1 tvg-id="萌宠TV" tvg-name="萌宠TV" tvg-logo="https://logo.laobaitv.net/萌宠TV" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226071/10000100000000060000000000405011_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",萌宠TV
 http://192.168.2.1:4022/rtp/239.3.1.102:8001
-#EXTINF:-1 tvg-id="jinyingjishi" tvg-name="金鹰纪实" tvg-logo="https://logo.laobaitv.net/金鹰纪实" group-title="其他频道",金鹰纪实
+#EXTINF:-1 tvg-id="jinyingjishi" tvg-name="金鹰纪实" tvg-logo="https://logo.laobaitv.net/金鹰纪实" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226050/10000100000000060000000000384062_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",金鹰纪实
 http://192.168.2.1:4022/rtp/239.3.1.58:8156
 #EXTINF:-1 tvg-id="kuailechuidiao" tvg-name="快乐垂钓" tvg-logo="https://logo.laobaitv.net/快乐垂钓" group-title="其他频道",快乐垂钓
 http://192.168.2.1:4022/rtp/239.3.1.164:8001
 #EXTINF:-1 tvg-id="cha" tvg-name="茶频道" tvg-logo="https://logo.laobaitv.net/茶频道" group-title="其他频道",茶频道
 http://192.168.2.1:4022/rtp/239.3.1.165:8001
-#EXTINF:-1 tvg-id="地理" tvg-name="地理" tvg-logo="https://logo.laobaitv.net/地理" group-title="其他频道",地理
+#EXTINF:-1 tvg-id="地理" tvg-name="地理" tvg-logo="https://logo.laobaitv.net/地理" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226043/10000100000000060000000000286229_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",地理
 http://192.168.2.1:4022/rtp/239.3.1.71:4120
-#EXTINF:-1 tvg-id="美妆" tvg-name="美妆" tvg-logo="https://logo.laobaitv.net/美妆" group-title="其他频道",美妆
+#EXTINF:-1 tvg-id="美妆" tvg-name="美妆" tvg-logo="https://logo.laobaitv.net/美妆" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226016/10000100000000060000000000285644_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",美妆
 http://192.168.2.1:4022/rtp/239.3.1.72:4120
-#EXTINF:-1 tvg-id="美人" tvg-name="美人" tvg-logo="https://logo.laobaitv.net/美人" group-title="其他频道",美人
+#EXTINF:-1 tvg-id="美人" tvg-name="美人" tvg-logo="https://logo.laobaitv.net/美人" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226011/10000100000000060000000000285645_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",美人
 http://192.168.2.1:4022/rtp/239.3.1.73:4120
-#EXTINF:-1 tvg-id="精选" tvg-name="精选" tvg-logo="https://logo.laobaitv.net/精选" group-title="其他频道",精选
+#EXTINF:-1 tvg-id="精选" tvg-name="精选" tvg-logo="https://logo.laobaitv.net/精选" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226018/10000100000000060000000000285646_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",精选
 http://192.168.2.1:4022/rtp/239.3.1.74:4120
-#EXTINF:-1 tvg-id="解密" tvg-name="解密" tvg-logo="https://logo.laobaitv.net/解密" group-title="其他频道",解密
+#EXTINF:-1 tvg-id="解密" tvg-name="解密" tvg-logo="https://logo.laobaitv.net/解密" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226013/10000100000000060000000000285647_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",解密
 http://192.168.2.1:4022/rtp/239.3.1.75:4120
-#EXTINF:-1 tvg-id="军事" tvg-name="军事" tvg-logo="https://logo.laobaitv.net/军事" group-title="其他频道",军事
+#EXTINF:-1 tvg-id="军事" tvg-name="军事" tvg-logo="https://logo.laobaitv.net/军事" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226020/10000100000000060000000000285648_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",军事
 http://192.168.2.1:4022/rtp/239.3.1.76:4120
-#EXTINF:-1 tvg-id="guoxue" tvg-name="国学" tvg-logo="https://logo.laobaitv.net/国学" group-title="其他频道",国学
+#EXTINF:-1 tvg-id="guoxue" tvg-name="国学" tvg-logo="https://logo.laobaitv.net/国学" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226015/10000100000000060000000000285649_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",国学
 http://192.168.2.1:4022/rtp/239.3.1.77:4120
-#EXTINF:-1 tvg-id="戏曲" tvg-name="戏曲" tvg-logo="https://logo.laobaitv.net/戏曲" group-title="其他频道",戏曲
+#EXTINF:-1 tvg-id="戏曲" tvg-name="戏曲" tvg-logo="https://logo.laobaitv.net/戏曲" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226022/10000100000000060000000000285650_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",戏曲
 http://192.168.2.1:4022/rtp/239.3.1.78:4120
-#EXTINF:-1 tvg-id="早教" tvg-name="早教" tvg-logo="https://logo.laobaitv.net/早教" group-title="其他频道",早教
+#EXTINF:-1 tvg-id="早教" tvg-name="早教" tvg-logo="https://logo.laobaitv.net/早教" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226017/10000100000000060000000000285651_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",早教
 http://192.168.2.1:4022/rtp/239.3.1.79:4120
-#EXTINF:-1 tvg-id="动画" tvg-name="动画" tvg-logo="https://logo.laobaitv.net/动画" group-title="其他频道",动画
+#EXTINF:-1 tvg-id="动画" tvg-name="动画" tvg-logo="https://logo.laobaitv.net/动画" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226024/10000100000000060000000000285652_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",动画
 http://192.168.2.1:4022/rtp/239.3.1.80:4120
-#EXTINF:-1 tvg-id="好学生" tvg-name="好学生" tvg-logo="https://logo.laobaitv.net/好学生" group-title="其他频道",好学生
+#EXTINF:-1 tvg-id="好学生" tvg-name="好学生" tvg-logo="https://logo.laobaitv.net/好学生" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226019/10000100000000060000000000285653_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",好学生
 http://192.168.2.1:4022/rtp/239.3.1.81:4120
-#EXTINF:-1 tvg-id="鉴赏" tvg-name="鉴赏" tvg-logo="https://logo.laobaitv.net/鉴赏" group-title="其他频道",鉴赏
+#EXTINF:-1 tvg-id="鉴赏" tvg-name="鉴赏" tvg-logo="https://logo.laobaitv.net/鉴赏" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226026/10000100000000060000000000285654_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",鉴赏
 http://192.168.2.1:4022/rtp/239.3.1.82:4120
-#EXTINF:-1 tvg-id="墨宝" tvg-name="墨宝" tvg-logo="https://logo.laobaitv.net/墨宝" group-title="其他频道",墨宝
+#EXTINF:-1 tvg-id="墨宝" tvg-name="墨宝" tvg-logo="https://logo.laobaitv.net/墨宝" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226021/10000100000000060000000000285655_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",墨宝
 http://192.168.2.1:4022/rtp/239.3.1.83:4120
-#EXTINF:-1 tvg-id="光影" tvg-name="光影" tvg-logo="https://logo.laobaitv.net/光影" group-title="其他频道",光影
+#EXTINF:-1 tvg-id="光影" tvg-name="光影" tvg-logo="https://logo.laobaitv.net/光影" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226028/10000100000000060000000000285656_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",光影
 http://192.168.2.1:4022/rtp/239.3.1.84:4120
-#EXTINF:-1 tvg-id="台球" tvg-name="台球" tvg-logo="https://logo.laobaitv.net/台球" group-title="其他频道",台球
+#EXTINF:-1 tvg-id="台球" tvg-name="台球" tvg-logo="https://logo.laobaitv.net/台球" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226023/10000100000000060000000000285657_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",台球
 http://192.168.2.1:4022/rtp/239.3.1.85:4120
-#EXTINF:-1 tvg-id="武术" tvg-name="武术" tvg-logo="https://logo.laobaitv.net/武术" group-title="其他频道",武术
+#EXTINF:-1 tvg-id="武术" tvg-name="武术" tvg-logo="https://logo.laobaitv.net/武术" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226025/10000100000000060000000000285659_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",武术
 http://192.168.2.1:4022/rtp/239.3.1.87:4120
-#EXTINF:-1 tvg-id="高网" tvg-name="高网" tvg-logo="https://logo.laobaitv.net/高网" group-title="其他频道",高网
+#EXTINF:-1 tvg-id="高网" tvg-name="高网" tvg-logo="https://logo.laobaitv.net/高网" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226032/10000100000000060000000000285660_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",高网
 http://192.168.2.1:4022/rtp/239.3.1.88:4120
-#EXTINF:-1 tvg-id="足球" tvg-name="足球" tvg-logo="https://logo.laobaitv.net/足球" group-title="其他频道",足球
+#EXTINF:-1 tvg-id="足球" tvg-name="足球" tvg-logo="https://logo.laobaitv.net/足球" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226027/10000100000000060000000000285661_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",足球
 http://192.168.2.1:4022/rtp/239.3.1.89:4120
-#EXTINF:-1 tvg-id="星影" tvg-name="星影" tvg-logo="https://logo.laobaitv.net/星影" group-title="其他频道",星影
+#EXTINF:-1 tvg-id="星影" tvg-name="星影" tvg-logo="https://logo.laobaitv.net/星影" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226029/10000100000000060000000000285686_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",星影
 http://192.168.2.1:4022/rtp/239.3.1.94:4120
-#EXTINF:-1 tvg-id="爱生活" tvg-name="爱生活" tvg-logo="https://logo.laobaitv.net/爱生活" group-title="其他频道",爱生活
+#EXTINF:-1 tvg-id="爱生活" tvg-name="爱生活" tvg-logo="https://logo.laobaitv.net/爱生活" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226030/10000100000000060000000000285658_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",爱生活
 http://192.168.2.1:4022/rtp/239.3.1.86:4120
 #EXTINF:-1 tvg-id="zhongguojiaoyu1tai" tvg-name="中国教育电视台一台" tvg-logo="https://logo.laobaitv.net/中国教育电视台一台" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226065/10000100000000060000000000384776_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",中国教育电视台一台
 http://192.168.2.1:4022/rtp/239.3.1.57:8152
-#EXTINF:-1 tvg-id="zhongguojiaoyu2tai" tvg-name="中国教育电视台二台" tvg-logo="https://logo.laobaitv.net/中国教育电视台二台" group-title="其他频道",中国教育电视台二台
+#EXTINF:-1 tvg-id="zhongguojiaoyu2tai" tvg-name="中国教育电视台二台" tvg-logo="https://logo.laobaitv.net/中国教育电视台二台" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226067/10000100000000060000000000384778_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",中国教育电视台二台
 http://192.168.2.1:4022/rtp/239.3.1.54:4120
 #EXTINF:-1 tvg-id="zhongguojiaoyu4tai" tvg-name="中国教育电视台四台" tvg-logo="https://logo.laobaitv.net/中国教育电视台四台" group-title="其他频道",中国教育电视台四台
 http://192.168.2.1:4022/rtp/239.3.1.56:4120
-#EXTINF:-1 tvg-id="shandongjiaoyu" tvg-name="山东教育" tvg-logo="https://logo.laobaitv.net/山东教育" group-title="山东频道",山东教育
+#EXTINF:-1 tvg-id="shandongjiaoyu" tvg-name="山东教育" tvg-logo="https://logo.laobaitv.net/山东教育" catchup="default" catchup-days="7" catchup-source="http://192.168.2.1:4022/rtsp/61.135.88.136/PLTV/88888892/224/3221226063/10000100000000060000000000384747_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="山东频道",山东教育
 http://192.168.2.1:4022/rtp/239.3.1.52:4120
