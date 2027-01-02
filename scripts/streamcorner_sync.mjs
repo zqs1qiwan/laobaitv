@@ -37,7 +37,7 @@ const CHANNELS = [
 ];
 
 const BLOCKED_SCRIPTS = [/disable-devtool/i, /popa_corner_cloud/i, /jambalaya/i];
-const MAX_EVENT_URLS = 3;
+const MAX_EVENT_URLS = 12;
 
 function attr(v) {
   return String(v).replace(/"/g, '&quot;');
