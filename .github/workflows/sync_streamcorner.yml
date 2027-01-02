@@ -1,0 +1,48 @@
+name: Sync StreamCorner
+
+on:
+  schedule:
+    # Twice a day (UTC 00:25 / 12:25 = 08:25 / 20:25 Beijing)
+    - cron: '25 0,12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-streamcorner
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Playwright Chromium
+        run: |
+          npm init -y >/dev/null 2>&1
+          npm install playwright@1.66.1 --no-audit --no-fund
+          npx playwright install --with-deps chromium
+
+      - name: Scrape streamcorner
+        run: node scripts/streamcorner_sync.mjs
+
+      - name: Commit changes
+        run: |
+          if [ -n "$(git status --porcelain stream/stream)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add stream/stream
+            git commit -m "Sync StreamCorner channels and live events"
+            git pull --rebase origin main
+            git push
+          else
+            echo "No changes"
+          fi
