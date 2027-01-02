@@ -17,23 +17,24 @@ const SITE = 'https://streamcorner.cloud';
 const UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 
+const LOGO_BASE = 'https://logo.laobaitv.net/';
 const GROUP_CHANNELS = 'StreamCorner';
 const GROUP_EVENTS = 'StreamCorner 赛事';
 
 const CHANNELS = [
-  { slug: 'amc', name: 'AMC', logo: 'https://m.media-amazon.com/images/S/pv-target-images/c4526445da1e72faca3e5b485c490386d3d6857c9a8b440bd871afbac79eac6f._SL500_FMpng_.png' },
-  { slug: 'cnn', name: 'CNN', logo: 'https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cnn-us.png' },
-  { slug: 'hbo-east', name: 'HBO EAST', logo: 'https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/HBO_EAST_WHITE_1920x1080_f._SL500_FMpng_.png' },
-  { slug: 'hbo-hits', name: 'HBO HITS', logo: 'https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/hbo_hits._SL500_FMpng_.png' },
-  { slug: 'hbo-comedy', name: 'HBO Comedy', logo: 'https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/HBO_Comedy._SL500_FMpng_.png' },
+  { slug: 'amc', logoName: 'AMC', name: 'AMC', logo: 'https://m.media-amazon.com/images/S/pv-target-images/c4526445da1e72faca3e5b485c490386d3d6857c9a8b440bd871afbac79eac6f._SL500_FMpng_.png' },
+  { slug: 'cnn', logoName: 'CNN', name: 'CNN', logo: 'https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cnn-us.png' },
+  { slug: 'hbo-east', logoName: 'HBO', name: 'HBO EAST', logo: 'https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/HBO_EAST_WHITE_1920x1080_f._SL500_FMpng_.png' },
+  { slug: 'hbo-hits', logoName: 'HBOHits', name: 'HBO HITS', logo: 'https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/hbo_hits._SL500_FMpng_.png' },
+  { slug: 'hbo-comedy', logoName: 'HBOCOMEDY', name: 'HBO Comedy', logo: 'https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/HBO_Comedy._SL500_FMpng_.png' },
   { slug: 'hbo-latino', name: 'HBO Latino', logo: 'https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/HBO_LAT._SL500_FMpng_.png' },
   { slug: 'hbo-drama', name: 'HBO DRAMA', logo: 'https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/hbo_drama._SL500_FMpng_.png' },
-  { slug: 'hbo-west', name: 'HBO WEST', logo: 'https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/HBO_WEST_WHITE_1920x1080_f._SL500_FMpng_.png' },
-  { slug: 'hbo-zone', name: 'HBO MOVIES', logo: 'https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/hbo_movies._SL500_FMpng_.png' },
-  { slug: 'nbc-knbc', name: 'NBC (KNBC)', logo: 'https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nbc-us.png' },
+  { slug: 'hbo-west', logoName: 'HBO', name: 'HBO WEST', logo: 'https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/HBO_WEST_WHITE_1920x1080_f._SL500_FMpng_.png' },
+  { slug: 'hbo-zone', logoName: 'HBOZONE', name: 'HBO MOVIES', logo: 'https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/hbo_movies._SL500_FMpng_.png' },
+  { slug: 'nbc-knbc', logoName: 'WNBCNEWYORKNBCEAST', name: 'NBC (KNBC)', logo: 'https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nbc-us.png' },
   { slug: 'nbcs-philadelphia', name: 'NBCS PHILADELPHIA', logo: 'https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nbcsn-philadelphia-us.png' },
-  { slug: 'premier-sports-1-uk', name: 'PREMIER SPORTS 1 UK', logo: 'https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/premier-sports-1-uk.png' },
-  { slug: 'premier-sports-2-uk', name: 'PREMIER SPORTS 2 UK', logo: 'https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/premier-sports-2-uk.png' },
+  { slug: 'premier-sports-1-uk', logoName: 'PREMIERSPORTS1', name: 'PREMIER SPORTS 1 UK', logo: 'https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/premier-sports-1-uk.png' },
+  { slug: 'premier-sports-2-uk', logoName: 'PREMIERSPORTS2', name: 'PREMIER SPORTS 2 UK', logo: 'https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/premier-sports-2-uk.png' },
 ];
 
 const BLOCKED_SCRIPTS = [/disable-devtool/i, /popa_corner_cloud/i, /jambalaya/i];
@@ -51,8 +52,9 @@ function extinf({ id, name, logo, group }) {
 }
 
 function channelEntry(ch, embedUrl) {
+  const logo = ch.logoName ? LOGO_BASE + ch.logoName : ch.logo;
   return [
-    extinf({ id: `sc-${ch.slug}`, name: ch.name, logo: ch.logo, group: GROUP_CHANNELS }),
+    extinf({ id: `sc-${ch.slug}`, name: ch.name, logo, group: GROUP_CHANNELS }),
     `webview://${embedUrl}`,
   ];
 }
